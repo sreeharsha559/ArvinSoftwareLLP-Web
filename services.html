@@ -98,6 +98,44 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <link rel="stylesheet" href="css/global.css">
+  <style>
+    .service-hero-banner {
+      background: linear-gradient(135deg, #0F132A 0%, #161A31 45%, #3E0EC9 100%);
+    }
+
+    .service-card-visual {
+      background: radial-gradient(circle at 75% 30%, rgba(149, 125, 255, 0.45), transparent 55%),
+                  linear-gradient(135deg, #0F132A 0%, #3E0EC9 100%);
+    }
+
+    .service-card {
+      background: #FFFFFF;
+      border: 1px solid #E6E0F0;
+      box-shadow: 0 4px 20px rgba(15, 19, 42, 0.04);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(15, 19, 42, 0.08), 0 8px 24px rgba(91, 30, 246, 0.12);
+    }
+
+    .process-card {
+      background: #FFFFFF;
+      border: 1px solid #E6E0F0;
+      box-shadow: 0 4px 20px rgba(15, 19, 42, 0.04);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .process-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(91, 30, 246, 0.1);
+    }
+
+    .cta-gradient-banner {
+      background: linear-gradient(90deg, #5B1EF6 0%, #4A14D4 55%, #3E0EC9 100%);
+    }
+  </style>
 </head>
 <body class="min-h-screen bg-transparent text-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
@@ -106,12 +144,233 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <!-- Page Content -->
   <main>
+    <!-- Hero Banner -->
+    <section class="service-hero-banner text-on-navy-dark py-section">
+      <div class="max-w-[1140px] mx-auto px-gutter-xl">
+        <div class="flex items-center gap-2 text-body-sm text-navy-muted mb-gutter-md">
+          <a href="index.html" class="hover:text-white transition-colors">Home</a>
+          <span>/</span>
+          <span class="text-white">Services</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-white mb-gutter-sm">
+          Services
+        </h1>
+        <p class="font-body text-body-lg text-navy-muted max-w-[620px]">
+          End-to-end industrial engineering — from site assessment and installation to 24/7 remote monitoring.
+        </p>
+      </div>
+    </section>
+
+    <!-- What We Do / Our Services Grid -->
     <section class="max-w-[1140px] mx-auto px-gutter-xl py-section-lg">
-      <span class="font-label text-label-sm uppercase text-primary mb-gutter-sm block">OUR SERVICES</span>
-      <h1 class="font-headline text-headline-lg text-on-surface text-balance mb-gutter-md">Our Services</h1>
-      <p class="font-body text-body-md text-on-surface-variant text-pretty mb-gutter-lg">
-        This page is under development. Please check back soon for detailed information about our services.
-      </p>
+      <div class="mb-gutter-xl">
+        <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs block">WHAT WE DO</span>
+        <h2 class="font-headline text-headline-lg text-on-surface">Our services</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+        <!-- 1. Custom Web & App Development -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
+            <div class="absolute -top-8 -right-8 w-40 h-40 rounded-full bg-lavender-glow/20"></div>
+            <div class="absolute top-6 left-10 w-24 h-16 rounded-md bg-white/10"></div>
+            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/20">
+              <span class="material-symbols-outlined text-[22px]">web</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-gutter-xs">Web &amp; App Engineering</h3>
+              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+                High-performance web applications and cross-platform mobile solutions tailored to your business workflows.
+              </p>
+            </div>
+            <a href="contact.html" class="inline-flex items-center gap-1 font-label text-label-sm uppercase text-primary hover:text-primary-deep transition-colors">
+              Request Consultation <span>&rarr;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 2. UI/UX & Product Design -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
+            <div class="absolute -top-6 -right-6 w-36 h-36 rounded-full bg-white/10"></div>
+            <div class="absolute top-8 left-8 w-20 h-20 rounded-full bg-lavender-glow/20"></div>
+            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/20">
+              <span class="material-symbols-outlined text-[22px]">design_services</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-gutter-xs">UI/UX &amp; Product Design</h3>
+              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+                Intuitive interfaces and cohesive design systems crafted for usability, clarity, and user engagement.
+              </p>
+            </div>
+            <a href="contact.html" class="inline-flex items-center gap-1 font-label text-label-sm uppercase text-primary hover:text-primary-deep transition-colors">
+              Request Consultation <span>&rarr;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 3. Cloud & Scalable Systems -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
+            <div class="absolute -bottom-10 -right-10 w-44 h-44 rounded-full bg-lavender-glow/15"></div>
+            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/20">
+              <span class="material-symbols-outlined text-[22px]">cloud_done</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-gutter-xs">Cloud &amp; Scalable Systems</h3>
+              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+                Resilient backend architectures, APIs, and automated deployments engineered to scale with demand.
+              </p>
+            </div>
+            <a href="contact.html" class="inline-flex items-center gap-1 font-label text-label-sm uppercase text-primary hover:text-primary-deep transition-colors">
+              Request Consultation <span>&rarr;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 4. SOP & Workflow Automation -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
+            <div class="absolute top-4 right-10 w-28 h-28 rounded-full bg-white/10"></div>
+            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/20">
+              <span class="material-symbols-outlined text-[22px]">assignment_turned_in</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-gutter-xs">SOP &amp; Workflow Systems</h3>
+              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+                Custom operational platforms like Madam Chocolate's SOP Management Web Application to streamline compliance.
+              </p>
+            </div>
+            <a href="contact.html" class="inline-flex items-center gap-1 font-label text-label-sm uppercase text-primary hover:text-primary-deep transition-colors">
+              Request Consultation <span>&rarr;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 5. Booking & Transit Platforms -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
+            <div class="absolute -top-6 left-12 w-32 h-32 rounded-full bg-lavender-glow/20"></div>
+            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/20">
+              <span class="material-symbols-outlined text-[22px]">directions_bus</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-gutter-xs">Booking &amp; Transit Platforms</h3>
+              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+                Real-time route discovery, seat selection, and ticketing systems built for platforms like WoW Bus.
+              </p>
+            </div>
+            <a href="contact.html" class="inline-flex items-center gap-1 font-label text-label-sm uppercase text-primary hover:text-primary-deep transition-colors">
+              Request Consultation <span>&rarr;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 6. Maintenance & Growth -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
+            <div class="absolute -bottom-8 right-6 w-36 h-36 rounded-full bg-white/10"></div>
+            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/20">
+              <span class="material-symbols-outlined text-[22px]">trending_up</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-gutter-xs">Maintenance &amp; Growth</h3>
+              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+                Continuous optimization, security updates, and feature evolution long after your initial launch.
+              </p>
+            </div>
+            <a href="contact.html" class="inline-flex items-center gap-1 font-label text-label-sm uppercase text-primary hover:text-primary-deep transition-colors">
+              Request Consultation <span>&rarr;</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- OUR PROCESS Section -->
+    <section id="process" class="bg-surface-subtle/60 py-section-lg border-t border-outline-subtle">
+      <div class="max-w-[1140px] mx-auto px-gutter-xl">
+        <div class="max-w-[760px] mb-gutter-xl">
+          <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs block">OUR PROCESS</span>
+          <h2 class="font-headline text-headline-lg text-on-surface mb-gutter-sm">
+            From the first idea to a lasting solution.
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant">
+            Every successful product starts with understanding the problem. Our structured development approach turns your vision into reliable, scalable software through collaboration, precision and continuous improvement.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <!-- 01 -->
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">01</span>
+            <h3 class="font-headline text-title-md text-on-surface mb-1">Discover &amp; Understand</h3>
+            <p class="font-label text-label-md text-primary mb-gutter-xs">Understanding before engineering.</p>
+            <p class="font-body text-body-sm text-on-surface-variant">
+              We begin by understanding your business, goals and challenges. Through detailed discussions and requirement analysis, we define the right direction for your solution.
+            </p>
+          </div>
+
+          <!-- 02 -->
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">02</span>
+            <h3 class="font-headline text-title-md text-on-surface mb-1">Design &amp; Develop</h3>
+            <p class="font-label text-label-md text-primary mb-gutter-xs">Turning possibilities into reality.</p>
+            <p class="font-body text-body-sm text-on-surface-variant">
+              Our team transforms requirements into thoughtful designs and robust software, combining modern technologies with practical engineering to build solutions that work.
+            </p>
+          </div>
+
+          <!-- 03 -->
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">03</span>
+            <h3 class="font-headline text-title-md text-on-surface mb-1">Test &amp; Deliver</h3>
+            <p class="font-label text-label-md text-primary mb-gutter-xs">Quality at every stage.</p>
+            <p class="font-body text-body-sm text-on-surface-variant">
+              We thoroughly test, refine and validate every solution to ensure performance, usability and reliability before deployment.
+            </p>
+          </div>
+
+          <!-- 04 -->
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">04</span>
+            <h3 class="font-headline text-title-md text-on-surface mb-1">Evolve &amp; Scale</h3>
+            <p class="font-label text-label-md text-primary mb-gutter-xs">Built for today. Ready for tomorrow.</p>
+            <p class="font-body text-body-sm text-on-surface-variant">
+              Our commitment continues beyond delivery. We help maintain, optimize and evolve your software as your business grows and new opportunities emerge.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="cta-gradient-banner py-12 text-white">
+      <div class="max-w-[1140px] mx-auto px-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div>
+          <h2 class="font-headline text-headline-md text-white mb-1">
+            Ready to build your next digital solution?
+          </h2>
+          <p class="font-body text-body-md text-primary-soft">
+            Let's discuss your requirements and turn your vision into scalable software.
+          </p>
+        </div>
+        <a href="contact.html" class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-white hover:bg-surface-subtle text-primary font-label text-label-lg transition-colors shrink-0">
+          Get in touch
+        </a>
+      </div>
     </section>
   </main>
 
