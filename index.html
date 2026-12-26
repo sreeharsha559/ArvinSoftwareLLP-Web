@@ -1,0 +1,663 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arvin Software LLP — Thoughtfully Engineered Digital Products</title>
+  <link rel="shortcut icon" type="image/png" href="assets/logos/favicon.png">
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#5B1EF6',
+        'on-primary': '#FFFFFF',
+        'primary-deep': '#3E0EC9',
+        'on-primary-deep': '#FFFFFF',
+        'primary-soft': '#E6DEFF',
+        'on-primary-soft': '#1D0061',
+        'navy-dark': '#0F132A',
+        'on-navy-dark': '#FFFFFF',
+        'navy-mid': '#161A31',
+        'on-navy-mid': '#FFFFFF',
+        'navy-muted': '#A6A9C7',
+        'surface': '#FFFFFF',
+        'on-surface': '#161A31',
+        'surface-subtle': '#F4EEFF',
+        'on-surface-subtle': '#161A31',
+        'on-surface-variant': '#595D78',
+        'outline': '#DEE0FF',
+        'outline-subtle': '#E6E0F0',
+        'outline-dark': '#41455F',
+        'lavender-glow': '#957DFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Lato"', 'sans-serif'],
+        'headline': ['"Lato"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Aptos"', '"Segoe UI"', 'Arial', 'sans-serif'],
+        'label': ['"Aptos"', '"Segoe UI"', 'Arial', 'sans-serif'],
+        'stat': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'stat-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'stat-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+</head>
+<body class="min-h-[1024px] bg-transparent text-on-surface font-body antialiased has-hero" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Hero & Header Band -->
+  <div class="hero-surface text-on-navy-dark">
+    <div class="hero-media-layer" aria-hidden="true">
+      <picture>
+        <source srcset="assets/images/hero-mobile.jpeg" media="(max-width: 767px)">
+        <img class="hero-bg-image" src="assets/images/hero.png" alt="">
+      </picture>
+      <div class="hero-scrim"></div>
+    </div>
+
+    <!-- Navbar Placeholder -->
+    <div id="navbar-placeholder"></div>
+
+    <section id="top" class="relative z-10 max-w-[1140px] mx-auto px-gutter-xl pt-52 pb-40 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+      <!-- Left Hero Copy -->
+      <div class="lg:col-span-6 flex flex-col items-start reveal">
+        <p class="font-body text-body-sm text-navy-muted mb-gutter-md tracking-wide uppercase" data-design-text-token="body-sm">
+          <!-- Arvin Software LLP -->
+        </p>
+
+        <!-- COMPONENT: typography-display -->
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-navy-dark text-balance mb-gutter-md">
+          Good ideas deserve better technology.
+        </h1>
+
+        <!-- COMPONENT: typography-body -->
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-[#DADCEF] text-pretty max-w-lg mb-gutter-xl">
+          We turn business challenges into thoughtfully engineered digital products. From platforms that connect people to systems that bring operations together, we build technology with a clear purpose: making things work better.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <a href="work.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="glass-btn-primary inline-flex items-center justify-center rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-glow">
+            <span class="relative z-10 font-label text-label-lg" data-design-text-token="label-lg">Explore Our Work</span>
+          </a>
+
+          <!-- COMPONENT: button-secondary-dark -->
+          <!-- <a href="#contact" data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary" class="glass-btn-secondary inline-flex items-center justify-center rounded-full text-on-navy-dark px-gutter-lg py-gutter-sm font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-glow">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Get in Touch</span>
+          </a> -->
+        </div>
+      </div>
+    </section>
+  </div>
+
+
+<main>
+  <section id="work" aria-label="Our work"
+    class="relative z-10 -mt-24 max-w-[1140px] mx-auto px-gutter-xl w-full">
+
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md items-stretch w-full">
+
+      <!-- WoW Bus Project -->
+      <a href="work.html"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="glass-card project-card flex flex-col text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary w-full">
+
+        <div class="project-thumb">
+          <img
+            src="assets/images/project-wow.jpeg"
+            alt="WoW Bus - Bus Booking and Transportation Platform"
+            loading="lazy">
+        </div>
+
+        <div class="project-info relative z-10 p-gutter-md flex items-center">
+          <h2 class="font-label text-label-md text-on-surface"
+            data-design-text-token="label-md">
+            WoW Bus - Bus Booking &amp; Transportation Platform
+          </h2>
+        </div>
+      </a>
+
+
+      <!-- Madam Chocolate Project -->
+      <a href="work.html"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="glass-card project-card flex flex-col text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary w-full">
+
+        <div class="project-thumb">
+          <img
+            src="assets/images/project-sop.png"
+            alt="Madam Chocolate - SOP Management Web Application"
+            loading="lazy">
+        </div>
+
+        <div class="project-info relative z-10 p-gutter-md flex items-center">
+          <h2 class="font-label text-label-md text-on-surface"
+            data-design-text-token="label-md">
+            Madam Chocolate - SOP Management Web Application
+          </h2>
+        </div>
+      </a>
+      <!-- Explore Our Work Card -->
+<a href="work.html"
+   class="glass-card project-cta flex flex-col justify-end w-full">
+
+    <div class="relative z-10 p-gutter-md">
+        <h2 class="font-label text-label-md text-black">
+            Explore Our Work →
+        </h2>
+    </div>
+
+</a>
+    </div>
+  </section>
+</main>
+
+
+
+    <!-- About Us Section -->
+    <section id="about" class="section-clear py-section-lg relative">
+      <div class="bg-ambient-orbs opacity-60" aria-hidden="true">
+        <div class="orb orb-2" style="top: auto; bottom: -20%; left: 60%; width: 280px; height: 280px;"></div>
+      </div>
+      <div class="relative z-10 max-w-[1140px] mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-6 flex flex-col items-start">
+          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-primary mb-gutter-sm">
+            ABOUT US
+          </span>
+
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance mb-gutter-md" data-design-text-token="headline-lg">
+            We see the problem. We build the solution.
+          </h2>
+
+          <p class="font-body text-body-md text-on-surface-variant text-pretty mb-gutter-md" data-design-text-token="body-md">
+            At Arvin Software LLP, we build software around real-world business needs. We bring together thoughtful engineering, practical problem-solving, and an understanding of how businesses operate to create digital products that make a difference.
+          </p>
+
+          <p class="font-body text-body-md text-on-surface-variant text-pretty mb-gutter-lg" data-design-text-token="body-md">
+            From simplifying the way people travel to bringing structure to business operations, our work begins with one question:
+            <strong class="font-bold text-primary">How can technology make this better?</strong>
+          </p>
+
+          <ul class="w-full grid grid-cols-1 sm:grid-cols-2 gap-x-gutter-lg gap-y-gutter-sm mb-gutter-xl">
+            <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-label-md text-primary" aria-hidden="true">check</span>
+              <span data-design-text-token="body-md">Built Around Real Needs</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-label-md text-primary" aria-hidden="true">check</span>
+              <span data-design-text-token="body-md">Thoughtful by Design</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm font-body text-body-md text-on-surface-variant sm:col-span-2">
+              <span class="material-symbols-outlined text-label-md text-primary" aria-hidden="true">check</span>
+              <span data-design-text-token="body-md">Made to Scale</span>
+            </li>
+          </ul>
+
+          <a href="services.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="glass-btn-primary inline-flex items-center justify-center rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-glow">
+            <span class="relative z-10 font-label text-label-lg" data-design-text-token="label-lg">Our Services</span>
+          </a>
+        </div>
+
+        <!-- Right — asymmetric image collage -->
+        <div class="lg:col-span-6 flex items-center justify-start lg:justify-end w-full">
+          <div class="about-collage max-w-[560px] ml-auto">
+            <div class="about-collage-col">
+              <figure class="collage-card collage-tall">
+                <img src="assets/images/bo1.png" alt="Business operations software interface" loading="lazy">
+                <figcaption class="collage-label">
+                  Business Operations
+                </figcaption>
+              </figure>
+              <figure class="collage-card collage-short">
+                <img src="assets/images/wf1.png" alt="Workflow automation concept" loading="lazy">
+                <figcaption class="collage-label">
+                  Workflow Automation
+                </figcaption>
+              </figure>
+            </div>
+
+            <figure class="collage-card collage-card--center">
+              <img src="assets/images/dps1.png" alt="Arvin Software LLP digital product studio" loading="lazy">
+              <figcaption class="collage-label">
+                Digital Product Studio
+              </figcaption>
+            </figure>
+
+            <div class="about-collage-col">
+              <figure class="collage-card collage-tall">
+                <img src="assets/images/sm1.png" alt="Smart mobility and bus booking platform" loading="lazy">
+                <figcaption class="collage-label">
+                  Smart Mobility
+                </figcaption>
+              </figure>
+              <figure class="collage-card collage-short">
+                <img src="assets/images/tc.png" alt="Team collaboration concept" loading="lazy">
+                <figcaption class="collage-label">
+                  Team Collaboration
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-glass py-section-lg border-t border-b">
+      <div class="max-w-[1140px] mx-auto px-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end mb-gutter-xl">
+          <div class="lg:col-span-7">
+            <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="block font-label text-label-sm uppercase text-primary mb-gutter-sm">
+              OUR SERVICES
+            </span>
+            <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              From the first idea to final interface.
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Great software isn't just about writing code. It's about understanding what needs to work, who it needs to work for, and how to make the entire experience better.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Featured Service Card -->
+          <article class="lg:col-span-5 art-indigo-gradient glass-card-featured relative overflow-hidden p-gutter-xl text-on-navy-dark flex flex-col justify-between">
+            <div class="absolute -top-8 -right-8 w-40 h-40 rounded-full bg-surface/10"></div>
+            <div class="relative z-10">
+              <div class="pill-glass inline-flex items-center gap-gutter-xs rounded-full px-gutter-md py-gutter-xs mb-gutter-lg">
+                <span class="material-symbols-outlined text-label-md text-primary-soft" aria-hidden="true">code</span>
+                <span class="font-label text-label-sm uppercase text-primary-soft" data-design-text-token="label-sm">Custom Build</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-navy-dark mb-gutter-sm" data-design-text-token="headline-sm">
+                Custom Software Development
+              </h3>
+              <p class="font-body text-body-md text-primary-soft text-pretty mb-gutter-sm" data-design-text-token="body-md">
+                Software that fits the way you work.
+              </p>
+              <p class="font-body text-body-md text-navy-muted text-pretty mb-gutter-lg" data-design-text-token="body-md">
+                We develop tailored software solutions around your business logic, processes, and goals. No unnecessary complexity, just technology built to solve the right problems.
+              </p>
+            </div>
+
+            <ul class="relative z-10 flex flex-col gap-gutter-sm pt-gutter-lg border-t border-on-navy-dark/15">
+              <li class="flex items-center gap-gutter-sm font-body text-body-sm text-on-navy-dark">
+                <span class="material-symbols-outlined text-label-md text-primary-soft" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-sm">Built around your business logic</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-sm text-on-navy-dark">
+                <span class="material-symbols-outlined text-label-md text-primary-soft" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-sm">Practical, purposeful engineering</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm font-body text-body-sm text-on-navy-dark">
+                <span class="material-symbols-outlined text-label-md text-primary-soft" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-sm">No unnecessary complexity</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Right Bento Stack -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg items-stretch">
+            <article class="glass-card text-on-surface p-gutter-lg flex flex-col justify-between">
+              <div class="relative z-10">
+                <div class="glass-icon w-10 h-10 rounded-xl text-on-primary-soft flex items-center justify-center mb-gutter-md">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">web</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface mb-gutter-xs" data-design-text-token="title-md">Web Application Development</h3>
+                <p class="font-body text-body-sm text-primary mb-gutter-xs" data-design-text-token="body-sm">The right experience makes all the difference.</p>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  We create intuitive, responsive web applications that bring functionality and usability together, giving your users a better way to interact with your business.
+                </p>
+              </div>
+            </article>
+
+            <article class="glass-card text-on-surface p-gutter-lg flex flex-col justify-between">
+              <div class="relative z-10">
+                <div class="glass-icon w-10 h-10 rounded-xl text-on-primary-soft flex items-center justify-center mb-gutter-md">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">dashboard</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface mb-gutter-xs" data-design-text-token="title-md">Business Management Systems</h3>
+                <p class="font-body text-body-sm text-primary mb-gutter-xs" data-design-text-token="body-sm">Bring order to the way business gets done.</p>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  We develop structured digital systems that help businesses organize information, standardize processes, and manage operations with greater clarity.
+                </p>
+              </div>
+            </article>
+
+            <article class="sm:col-span-2 glass-card text-on-surface p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+              <div class="relative z-10 flex items-start gap-gutter-md">
+                <div class="glass-icon w-10 h-10 shrink-0 rounded-xl text-on-primary-soft flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">lightbulb</span>
+                </div>
+                <div>
+                  <h3 class="font-title text-title-md text-on-surface mb-gutter-xs" data-design-text-token="title-md">Digital Product Development</h3>
+                  <p class="font-body text-body-sm text-primary mb-gutter-xs" data-design-text-token="body-sm">Have an idea? Let's give it a working form.</p>
+                  <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    We transform concepts into functional digital products through thoughtful planning, design, and engineering.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Careers Section -->
+
+<section id="Leaders" class="section-clear py-section-lg relative">
+  <div class="bg-ambient-orbs opacity-40" aria-hidden="true">
+    <div class="orb orb-2" style="top: 10%; right: -5%; width: 320px; height: 320px;"></div>
+  </div>
+
+  <div class="relative z-10 max-w-[1140px] mx-auto px-gutter-xl">
+
+    <!-- Careers Introduction -->
+    <span
+      class="block font-label text-label-sm uppercase text-primary mb-4"
+      data-design-text-token="label-sm">
+Our Team Members
+    </span>
+
+    <!-- Leadership Team -->
+    <h3 class="font-title text-title-md text-on-surface mb-1"
+        data-design-text-token="title-md">
+
+    </h3>
+
+    <h2 class="font-headline text-headline-lg text-on-surface text-balance mb-0"
+        data-design-text-token="headline-lg">
+Meet our Experts
+</h2>
+
+    <p class="font-body text-on-surface-variant text-pretty mt-0 mb-10"
+       style="font-size: 18px; font-weight: 400; line-height: 1.6;">
+      Every great vision begins with people who dare to think differently.
+    </p>
+
+
+
+<div class="leadership-grid">
+
+  <!-- Vishal -->
+  <div class="glass-card leadership-card">
+    <div class="leadership-avatar">
+      <img
+        src="assets/images/team/vishal.jpg"
+        alt="Vishal - Head of Business"
+        onerror="this.style.display='none'"
+      >
+    </div>
+
+    <div class="leadership-info">
+      <h4>Vishal</h4>
+      <p>Head of Business</p>
+      <a href="https://www.linkedin.com/in/PROFILE-URL/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="leadership-linkedin"
+   aria-label="Vishal LinkedIn profile">
+    <i class="fab fa-linkedin-in"></i>
+</a>
+    </div>
+  </div>
+
+  <!-- Naveen -->
+  <div class="glass-card leadership-card">
+    <div class="leadership-avatar">
+      <img
+        src="assets/images/Naveen.jpeg"
+        alt="Naveen Kumar B R - Head of Technology"
+        onerror="this.style.display='none'"
+      >
+    </div>
+
+    <div class="leadership-info">
+      <h4>Naveen Kumar B R</h4>
+      <p>Head of Technology</p>
+      <a href="https://www.linkedin.com/in/naveen-bathigounivari-b8ba6116a/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="leadership-linkedin"
+   aria-label="Naveen LinkedIn profile">
+    <i class="fab fa-linkedin-in"></i>
+</a>
+    </div>
+  </div>
+
+  <!-- Akash -->
+  <div class="glass-card leadership-card">
+    <div class="leadership-avatar">
+      <img
+        src="assets/images/akash.jpeg"
+        alt="Akash Murthy T S - Head of Development"
+        onerror="this.style.display='none'"
+      >
+    </div>
+
+    <div class="leadership-info">
+      <h4>Akash Murthy T S</h4>
+      <p>Head of Development</p>
+      <a href="https://www.linkedin.com/in/PROFILE-URL/"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="leadership-linkedin"
+   aria-label="Akash LinkedIn profile">
+    <i class="fab fa-linkedin-in"></i>
+</a>
+    </div>
+  </div>
+
+</div>
+
+
+        <!-- Internship Opportunities -->
+        <div class="mt-section-lg" section id="careers">
+          <span class="font-label text-label-sm uppercase text-primary mb-gutter-lg" data-design-text-token="label-sm">CAREER OPPORTUNITIES</span>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance mb-0" data-design-text-token="headline-lg">
+            Your First Step Towards What's Next.
+          </h2>
+          <p class="font-body text-on-surface-variant text-pretty mt-0 mb-gutter-xl" style="font-size: 18px; font-weight: 400; line-height: 1.6;">
+            Don't Just Prepare For The Future. Start Building It.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <div class="glass-card text-on-surface p-gutter-lg">
+              <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs" data-design-text-token="label-sm">Engineering</span>
+              <h4 class="font-headline text-headline-sm text-on-surface mb-gutter-sm" data-design-text-token="headline-sm">Mobile Application Development Intern</h4>
+              <!-- <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Project: Bus Booking Platform</p> -->
+            </div>
+            <div class="glass-card text-on-surface p-gutter-lg">
+              <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs" data-design-text-token="label-sm">Engineering</span>
+              <h4 class="font-headline text-headline-sm text-on-surface mb-gutter-sm" data-design-text-token="headline-sm">Backend Development Intern</h4>
+              <!-- <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Project: Bus Booking Platform</p> -->
+            </div>
+            <div class="glass-card text-on-surface p-gutter-lg">
+              <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs" data-design-text-token="label-sm">Engineering</span>
+              <h4 class="font-headline text-headline-sm text-on-surface mb-gutter-sm" data-design-text-token="headline-sm">Frontend Development Intern</h4>
+              <!-- <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Project: Bus Booking Platform</p> -->
+            </div>
+            <div class="glass-card text-on-surface p-gutter-lg">
+              <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs" data-design-text-token="label-sm">Quality Assurance</span>
+              <h4 class="font-headline text-headline-sm text-on-surface mb-gutter-sm" data-design-text-token="headline-sm">Software Testing / QA Intern</h4>
+              <!-- <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Project: Shared support for both projects</p> -->
+            </div>
+            <div class="glass-card text-on-surface p-gutter-lg">
+              <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs" data-design-text-token="label-sm">Data Engineering</span>
+              <h4 class="font-headline text-headline-sm text-on-surface mb-gutter-sm" data-design-text-token="headline-sm">Database / Data Engineering Intern</h4>
+              <!-- <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Project: Shared support for both projects</p> -->
+            </div>
+            <div class="glass-card text-on-surface p-gutter-lg">
+              <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs" data-design-text-token="label-sm">Engineering</span>
+              <h4 class="font-headline text-headline-sm text-on-surface mb-gutter-sm" data-design-text-token="headline-sm">Cloud & DevOps Intern</h4>
+              <!-- <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Project: Bus Booking Platform</p> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="section-clear py-section-lg relative">
+      <div class="bg-ambient-orbs opacity-50" aria-hidden="true">
+        <div class="orb orb-1" style="top: 20%; right: -10%; width: 360px; height: 360px;"></div>
+        <div class="orb orb-3" style="bottom: -10%; left: 10%; width: 240px; height: 240px;"></div>
+      </div>
+      <div class="relative z-10 max-w-[1140px] mx-auto px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- Left Contact Details -->
+        <div class="lg:col-span-5 flex flex-col items-start">
+          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="block font-label text-label-sm uppercase text-primary mb-gutter-sm">
+            CONTACT US
+          </span>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance mb-gutter-md" data-design-text-token="headline-lg">
+            Have something in mind?
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty mb-gutter-xl" data-design-text-token="body-md">
+            Tell us what you're working on. Let's build something meaningful together.
+          </p>
+
+          <div class="flex flex-col gap-gutter-md w-full pt-gutter-lg border-t border-outline-subtle/60">
+            <!-- <div class="contact-info-row flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">mail</span>
+              <a href="mailto:arvinsoftwarellp@gmail.com" class="hover:text-primary transition-colors duration-300" data-design-text-token="body-md">arvinsoftwarellp@gmail.com</a>
+            </div>
+            <div class="contact-info-row flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">call</span>
+              <span data-design-text-token="body-md">8019813438</span>
+            </div>
+            <div class="contact-info-row flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+              <span data-design-text-token="body-md">NO 246/3, Balaji Service Station, 9th main road, Banasawadi, Bengaluru district, Bengaluru Urban, Karnataka, 560043</span>
+            </div> -->
+
+
+<div class="contact-info-row flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+  <span class="material-symbols-outlined contact-icon" aria-hidden="true">mail</span>
+  <span>arvinsoftwarellp@gmail.com</span>
+</div>
+
+<div class="contact-info-row flex items-center gap-gutter-sm font-body text-body-md text-on-surface">
+  <span class="material-symbols-outlined contact-icon" aria-hidden="true">call</span>
+  <span>+91 91879 28944</span>
+</div>
+
+<div class="contact-info-row address-row flex items-start gap-gutter-sm font-body text-body-md text-on-surface">
+  <span class="material-symbols-outlined contact-icon address-icon" aria-hidden="true">location_on</span>
+  <span>NO 246/3, Balaji Service Station, 9th main road, Banasawadi, Bengaluru district, Bengaluru Urban, Karnataka, 560043</span>
+</div>
+
+          </div>
+        </div>
+
+        <!-- Right Contact Form Card -->
+        <div class="lg:col-span-7 flex justify-start lg:justify-end">
+          <article class="glass-strong w-full max-w-lg text-on-surface p-gutter-xl">
+            <header class="relative z-10 mb-gutter-lg">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Send an Inquiry</h3>
+            </header>
+
+            <form action="#" method="post" class="relative z-10 flex flex-col gap-gutter-md" onsubmit="event.preventDefault();">
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="block">
+                <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Your Name</span>
+                <input type="text" name="name" placeholder="Your Name" class="glass-input w-full px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none">
+              </label>
+
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="block">
+                <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Email Address</span>
+                <input type="email" name="email" inputmode="email" placeholder="Email Address" class="glass-input w-full px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none">
+              </label>
+
+              <!-- COMPONENT: input-field-text -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="block">
+                <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Phone Number</span>
+                <input type="tel" name="phone" inputmode="tel" placeholder="Phone Number" class="glass-input w-full px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none">
+              </label>
+
+              <!-- COMPONENT: input-field-textarea -->
+              <label data-component-id="input-field-textarea" data-component-type="input-field" data-component-variant="textarea" class="block">
+                <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Tell Us About Your Project</span>
+                <textarea name="message" rows="3" placeholder="Tell Us About Your Project" class="glass-input w-full px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none"></textarea>
+              </label>
+
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="glass-btn-primary w-full inline-flex items-center justify-center rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lavender-glow mt-gutter-xs">
+                <span class="relative z-10 font-label text-label-lg" data-design-text-token="label-lg">Send Inquiry</span>
+              </button>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <script src="js/common.js"></script>
+
+</body></html>
