@@ -1,123 +1,969 @@
-<!DOCTYPE html><html lang="en"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us - Arvin Software LLP</title>
-  <link rel="shortcut icon" type="image/png" href="assets/logos/favicon.png">
-  <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
-globalThis.tailwind = globalThis.tailwind || {};
-globalThis.tailwind.config = {
-  darkMode: 'class',
-  theme: {
-    extend: {
-      colors: {
-        'primary': '#5B1EF6',
-        'on-primary': '#FFFFFF',
-        'primary-deep': '#3E0EC9',
-        'on-primary-deep': '#FFFFFF',
-        'primary-soft': '#E6DEFF',
-        'on-primary-soft': '#1D0061',
-        'navy-dark': '#0F132A',
-        'on-navy-dark': '#FFFFFF',
-        'navy-mid': '#161A31',
-        'on-navy-mid': '#FFFFFF',
-        'navy-muted': '#A6A9C7',
-        'surface': '#FFFFFF',
-        'on-surface': '#161A31',
-        'surface-subtle': '#F4EEFF',
-        'on-surface-subtle': '#161A31',
-        'on-surface-variant': '#595D78',
-        'outline': '#DEE0FF',
-        'outline-subtle': '#E6E0F0',
-        'outline-dark': '#41455F',
-        'lavender-glow': '#957DFF',
-        'error': '#BA1A1A',
-        'on-error': '#FFFFFF',
-      },
-      borderRadius: {
-        'sm': '6px',
-        'DEFAULT': '8px',
-        'md': '12px',
-        'lg': '16px',
-        'xl': '20px',
-        'full': '9999px',
-      },
-      spacing: {
-        'gutter-xs': '4px',
-        'gutter-sm': '8px',
-        'gutter-md': '16px',
-        'gutter-lg': '24px',
-        'gutter-xl': '32px',
-        'section': '64px',
-        'section-lg': '80px',
-        'page-margin': '32px',
-      },
-      fontFamily: {
-        'display': ['"Lato"', 'sans-serif'],
-        'headline': ['"Lato"', 'sans-serif'],
-        'title': ['"Lato"', 'sans-serif'],
-        'body': ['"Aptos"', '"Segoe UI"', 'Arial', 'sans-serif'],
-        'label': ['"Aptos"', '"Segoe UI"', 'Arial', 'sans-serif'],
-        'stat': ['"Lato"', 'sans-serif'],
-      },
-      fontSize: {
-        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
-        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
-        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
-        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
-        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
-        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
-        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
-        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
-        'stat-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'stat-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
-      },
-      transitionDuration: {
-        'state-change': '150ms',
-        'surface-enter': '250ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'surface-enter': '0ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'ease-out',
-        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
-      },
-    },
-  },
-};
-if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
-</script>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <link rel="stylesheet" href="css/global.css">
-</head>
-<body class="min-h-screen bg-transparent text-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Navbar Placeholder -->
-  <div id="navbar-placeholder"></div>
+    <title>Contact Us - Arvin Software LLP</title>
 
-  <!-- Page Content -->
-  <main>
-    <section class="max-w-[1140px] mx-auto px-gutter-xl py-section-lg">
-      <span class="font-label text-label-sm uppercase text-primary mb-gutter-sm block">CONTACT US</span>
-      <h1 class="font-headline text-headline-lg text-on-surface text-balance mb-gutter-md">Get in Touch</h1>
-      <p class="font-body text-body-md text-on-surface-variant text-pretty mb-gutter-lg">
-        This page is under development. Please check back soon for our contact form and contact information.
-      </p>
-    </section>
-  </main>
+    <link
+      rel="shortcut icon"
+      type="image/png"
+      href="assets/logos/favicon.png"
+    />
 
-  <!-- Footer Placeholder -->
-  <div id="footer-placeholder"></div>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
 
-  <script src="js/common.js"></script>
+    <!-- Tailwind CSS & Configuration: required by shared navbar and footer -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      /** @type {import('tailwindcss').Config} */
+      globalThis.tailwind = globalThis.tailwind || {};
+      globalThis.tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#5B1EF6",
+              "on-primary": "#FFFFFF",
+              "primary-deep": "#3E0EC9",
+              "on-primary-deep": "#FFFFFF",
+              "primary-soft": "#E6DEFF",
+              "on-primary-soft": "#1D0061",
+              "navy-dark": "#0F132A",
+              "on-navy-dark": "#FFFFFF",
+              "navy-mid": "#161A31",
+              "on-navy-mid": "#FFFFFF",
+              "navy-muted": "#A6A9C7",
+              surface: "#FFFFFF",
+              "on-surface": "#161A31",
+              "surface-subtle": "#F4EEFF",
+              "on-surface-subtle": "#161A31",
+              "on-surface-variant": "#595D78",
+              outline: "#DEE0FF",
+              "outline-subtle": "#E6E0F0",
+              "outline-dark": "#41455F",
+              "lavender-glow": "#957DFF",
+              error: "#BA1A1A",
+              "on-error": "#FFFFFF",
+            },
+            borderRadius: {
+              sm: "6px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              xl: "20px",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-xs": "4px",
+              "gutter-sm": "8px",
+              "gutter-md": "16px",
+              "gutter-lg": "24px",
+              "gutter-xl": "32px",
+              section: "64px",
+              "section-lg": "80px",
+              "page-margin": "32px",
+            },
+            fontFamily: {
+              display: ['"Lato"', "sans-serif"],
+              headline: ['"Lato"', "sans-serif"],
+              title: ['"Lato"', "sans-serif"],
+              body: ['"Aptos"', '"Segoe UI"', "Arial", "sans-serif"],
+              label: ['"Aptos"', '"Segoe UI"', "Arial", "sans-serif"],
+              stat: ['"Lato"', "sans-serif"],
+            },
+            fontSize: {
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "54px",
+                  letterSpacing: "-1px",
+                  fontWeight: "700",
+                },
+              ],
+              "display-lg-mobile": [
+                "32px",
+                {
+                  lineHeight: "38px",
+                  letterSpacing: "-0.5px",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "38px",
+                  letterSpacing: "-0.5px",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-md": [
+                "28px",
+                {
+                  lineHeight: "34px",
+                  letterSpacing: "-0.4px",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-sm": [
+                "20px",
+                {
+                  lineHeight: "26px",
+                  letterSpacing: "-0.2px",
+                  fontWeight: "700",
+                },
+              ],
+              "title-md": [
+                "16px",
+                {
+                  lineHeight: "22px",
+                  letterSpacing: "0px",
+                  fontWeight: "600",
+                },
+              ],
+              "body-lg": [
+                "16px",
+                {
+                  lineHeight: "24px",
+                  letterSpacing: "0px",
+                  fontWeight: "400",
+                },
+              ],
+              "body-md": [
+                "14px",
+                {
+                  lineHeight: "22px",
+                  letterSpacing: "0px",
+                  fontWeight: "400",
+                },
+              ],
+              "body-sm": [
+                "12px",
+                {
+                  lineHeight: "18px",
+                  letterSpacing: "0px",
+                  fontWeight: "400",
+                },
+              ],
+              "label-lg": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0px",
+                  fontWeight: "700",
+                },
+              ],
+              "label-md": [
+                "13px",
+                {
+                  lineHeight: "18px",
+                  letterSpacing: "0px",
+                  fontWeight: "600",
+                },
+              ],
+              "label-sm": [
+                "11px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.8px",
+                  fontWeight: "700",
+                },
+              ],
+              "stat-lg": [
+                "36px",
+                {
+                  lineHeight: "42px",
+                  letterSpacing: "-0.5px",
+                  fontWeight: "700",
+                },
+              ],
+              "stat-lg-mobile": [
+                "28px",
+                {
+                  lineHeight: "34px",
+                  letterSpacing: "-0.4px",
+                  fontWeight: "700",
+                },
+              ],
+            },
+            transitionDuration: {
+              "state-change": "150ms",
+              "surface-enter": "250ms",
+            },
+            transitionDelay: {
+              "state-change": "0ms",
+              "surface-enter": "0ms",
+            },
+            transitionTimingFunction: {
+              "state-change": "ease-out",
+              "surface-enter": "cubic-bezier(0.2, 0, 0, 1)",
+            },
+          },
+        },
+      };
+      if (typeof module !== "undefined")
+        module.exports = globalThis.tailwind.config;
+    </script>
 
-</body></html>
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+      rel="stylesheet"
+    />
+
+    <!-- Existing Global CSS -->
+    <link rel="stylesheet" href="css/global.css" />
+
+    <!-- Contact Page CSS -->
+    <style>
+      /* =================================
+       CONTACT PAGE BASE
+    ================================= */
+
+      .contact-page {
+        background: #f8f6ff;
+        color: #161a31;
+        padding-bottom: 80px;
+        font-family: Aptos, "Segoe UI", Arial, sans-serif;
+      }
+
+      .contact-page * {
+        box-sizing: border-box;
+      }
+
+      /* =================================
+       HERO SECTION
+    ================================= */
+
+      .contact-hero {
+        background: linear-gradient(
+          115deg,
+          #111a3a 0%,
+          #3510a5 55%,
+          #5b1ef6 100%
+        );
+        color: #ffffff;
+        padding: 55px 24px 115px;
+      }
+
+      .contact-hero-inner {
+        max-width: 1140px;
+        margin: auto;
+      }
+
+      .contact-breadcrumb {
+        font-size: 13px;
+        color: #ddd4ff;
+        margin-bottom: 22px;
+      }
+
+      .contact-breadcrumb a {
+        color: #ddd4ff;
+        text-decoration: none;
+      }
+
+      .contact-breadcrumb a:hover {
+        color: white;
+      }
+
+      .contact-hero h1 {
+        font-family: Lato, sans-serif;
+        font-size: clamp(32px, 5vw, 46px);
+        font-weight: 700;
+        line-height: 1.2;
+        margin: 0 0 14px;
+        color: #ffffff;
+      }
+
+      .contact-hero p {
+        max-width: 600px;
+        font-size: 15px;
+        line-height: 1.8;
+        color: #e2ddff;
+        margin: 0;
+      }
+
+      /* =================================
+       MAIN CONTACT LAYOUT
+    ================================= */
+
+      .contact-main {
+        max-width: 1140px;
+        margin: -65px auto 0;
+        padding: 0 24px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1.35fr 0.9fr;
+        gap: 26px;
+        align-items: start;
+      }
+
+      /* =================================
+       CONTACT CARDS
+    ================================= */
+
+      .contact-card {
+        background: #ffffff;
+        border: 1px solid #e9e3fa;
+        border-radius: 22px;
+        padding: 34px;
+        box-shadow: 0 12px 40px rgba(39, 20, 91, 0.09);
+      }
+
+      .contact-eyebrow {
+        color: #5b1ef6;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+        margin-bottom: 9px;
+      }
+
+      .contact-card h2 {
+        font-family: Lato, sans-serif;
+        font-size: 25px;
+        font-weight: 700;
+        color: #161a31;
+        margin: 0 0 9px;
+      }
+
+      .contact-description {
+        color: #77758b;
+        font-size: 14px;
+        line-height: 1.7;
+        margin: 0 0 27px;
+      }
+
+      /* =================================
+       CONTACT FORM
+    ================================= */
+
+      .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .contact-form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+
+      .contact-field {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        min-width: 0;
+      }
+
+      .contact-field label {
+        font-family: Aptos, "Segoe UI", Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        color: #29263d;
+      }
+
+      .contact-field input,
+      .contact-field textarea {
+        width: 100%;
+        border: 1px solid #e5e0ef;
+        background: #ffffff;
+        border-radius: 12px;
+        padding: 13px 15px;
+        font-family: Aptos, "Segoe UI", Arial, sans-serif;
+        font-size: 14px;
+        color: #161a31;
+        outline: none;
+        transition:
+          border-color 0.25s ease,
+          box-shadow 0.25s ease;
+        box-shadow: none;
+      }
+
+      .contact-field input {
+        height: 48px;
+      }
+
+      .contact-field textarea {
+        min-height: 130px;
+        resize: vertical;
+      }
+
+      .contact-field input:focus,
+      .contact-field textarea:focus {
+        border-color: #5b1ef6;
+        box-shadow: 0 0 0 3px rgba(91, 30, 246, 0.1);
+      }
+
+      .contact-field input::placeholder,
+      .contact-field textarea::placeholder {
+        color: #a6a3b4;
+      }
+
+      /* Submit button */
+
+      .contact-submit {
+        width: 100%;
+        min-height: 48px;
+        border: none;
+        border-radius: 30px;
+        background: linear-gradient(100deg, #5b1ef6, #3e0ec9);
+        color: white;
+        font-family: Aptos, "Segoe UI", Arial, sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: 0.25s ease;
+      }
+
+      .contact-submit:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 22px rgba(91, 30, 246, 0.25);
+      }
+
+      .contact-submit i {
+        margin-left: 7px;
+      }
+
+      .contact-note {
+        color: #9290a0;
+        font-size: 12px;
+        line-height: 1.5;
+        margin: 0;
+      }
+
+      .contact-feedback {
+        display: none;
+        padding: 13px;
+        border-radius: 10px;
+        font-size: 13px;
+        line-height: 1.6;
+        background: #f1edff;
+        color: #3e0ec9;
+      }
+
+      /* =================================
+       RIGHT CONTACT COLUMN
+    ================================= */
+
+      .contact-side {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .contact-details-card {
+        padding: 28px;
+      }
+
+      .contact-details-card h3 {
+        font-family: Lato, sans-serif;
+        font-size: 19px;
+        font-weight: 700;
+        margin: 0 0 20px;
+        color: #161a31;
+      }
+
+      .contact-info-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 13px 10px;
+        border-radius: 12px;
+        transition: background 0.2s ease;
+      }
+
+      .contact-info-row:hover {
+        background: #f5f1ff;
+      }
+
+      .contact-icon {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #eee8ff;
+        color: #5b1ef6;
+        border-radius: 11px;
+        font-size: 16px;
+      }
+
+      .contact-info-content {
+        min-width: 0;
+      }
+
+      .contact-info-content h4 {
+        font-family: Aptos, "Segoe UI", Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        color: #29263d;
+        margin: 0 0 5px;
+      }
+
+      .contact-info-content p,
+      .contact-info-content a {
+        font-size: 13px;
+        line-height: 1.7;
+        color: #77758b;
+        text-decoration: none;
+        overflow-wrap: anywhere;
+        margin: 0;
+      }
+
+      .contact-info-content a:hover {
+        color: #5b1ef6;
+      }
+
+      /* =================================
+       OFFICE LOCATION CARD
+    ================================= */
+
+      .contact-location-card {
+        position: relative;
+        overflow: hidden;
+        min-height: 190px;
+        padding: 27px;
+        border-radius: 20px;
+        background: linear-gradient(135deg, #21105e, #5420db, #773bfa);
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        isolation: isolate;
+      }
+
+      .contact-location-card::before {
+        content: "";
+        position: absolute;
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.12);
+        top: -65px;
+        right: -15px;
+        z-index: -1;
+      }
+
+      .contact-location-card::after {
+        content: "";
+        position: absolute;
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        top: -30px;
+        right: 25px;
+        z-index: -1;
+      }
+
+      .location-icon {
+        font-size: 25px;
+        margin-bottom: 16px;
+      }
+
+      .contact-location-card h3 {
+        font-family: Lato, sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        margin: 0 0 8px;
+        color: #ffffff;
+      }
+
+      .contact-location-card p {
+        font-size: 12px;
+        line-height: 1.7;
+        color: #e5ddff;
+        margin: 0 0 12px;
+      }
+
+      .contact-location-card a {
+        color: white;
+        font-size: 12px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .contact-location-card a:hover {
+        text-decoration: underline;
+      }
+
+      /* =================================
+       TABLET RESPONSIVENESS
+    ================================= */
+
+      @media (max-width: 850px) {
+        .contact-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-side {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          align-items: stretch;
+        }
+
+        .contact-details-card {
+          grid-row: span 2;
+        }
+      }
+
+      /* =================================
+       MOBILE RESPONSIVENESS
+    ================================= */
+
+      @media (max-width: 600px) {
+        .contact-page {
+          padding-bottom: 50px;
+        }
+
+        .contact-hero {
+          padding: 42px 20px 100px;
+        }
+
+        .contact-hero h1 {
+          font-size: 32px;
+        }
+
+        .contact-hero p {
+          font-size: 14px;
+        }
+
+        .contact-main {
+          padding: 0 16px;
+          margin-top: -55px;
+        }
+
+        .contact-grid {
+          gap: 18px;
+        }
+
+        .contact-card {
+          padding: 23px 19px;
+          border-radius: 17px;
+        }
+
+        .contact-form-row {
+          grid-template-columns: 1fr;
+          gap: 18px;
+        }
+
+        .contact-side {
+          display: flex;
+          flex-direction: column;
+        }
+
+        .contact-details-card {
+          padding: 23px 19px;
+        }
+
+        .contact-location-card {
+          min-height: 180px;
+        }
+      }
+    </style>
+  </head>
+
+  <body
+    class="min-h-screen bg-transparent text-on-surface font-body antialiased"
+  >
+    <!-- Shared Navbar: Do not modify -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- CONTACT PAGE -->
+    <div class="contact-page">
+      <!-- Hero Section -->
+      <section class="contact-hero">
+        <div class="contact-hero-inner">
+          <div class="contact-breadcrumb">
+            <a href="index.html">Home</a> / Contact Us
+          </div>
+
+          <h1>Get in Touch</h1>
+
+          <p>
+            Speak directly with our engineering team. Have a question or
+            interested in our services? We're here to help you turn your ideas
+            into reality.
+          </p>
+        </div>
+      </section>
+
+      <!-- Main Contact Section -->
+      <main class="contact-main">
+        <div class="contact-grid">
+          <!-- Contact Form -->
+          <section class="contact-card">
+            <div class="contact-eyebrow">Send a Message</div>
+
+            <h2>Talk to our team</h2>
+
+            <p class="contact-description">
+              Fill out the form below and tell us how we can help. Our team
+              would be happy to hear from you.
+            </p>
+
+            <form class="contact-form" id="contact-form">
+              <div class="contact-form-row">
+                <div class="contact-field">
+                  <label for="contact-name">Full Name</label>
+
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Your name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="contact-field">
+                  <label for="contact-email">Email Address</label>
+
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="contact-field">
+                <label for="contact-subject">Subject</label>
+
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="How can we help you?"
+                  required
+                />
+              </div>
+
+              <div class="contact-field">
+                <label for="contact-message">Message</label>
+
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  placeholder="Tell us about your enquiry..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="contact-submit">
+                Send Message
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+
+              <p class="contact-note">
+                Your information will only be used to respond to your enquiry.
+              </p>
+
+              <div
+                class="contact-feedback"
+                id="contact-feedback"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </form>
+          </section>
+
+          <!-- Right Side Contact Information -->
+          <div class="contact-side">
+            <!-- Direct Contact Card -->
+            <section class="contact-card contact-details-card">
+              <h3>Direct Contact</h3>
+
+              <!-- Email -->
+              <div class="contact-info-row">
+                <div class="contact-icon">
+                  <i class="fa-regular fa-envelope"></i>
+                </div>
+
+                <div class="contact-info-content">
+                  <h4>Email</h4>
+
+                  <a
+                    id="company-email"
+                    href="mailto:Arvinsoftwarellp@gmail.com"
+                  >
+                    Arvinsoftwarellp@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <!-- Phone -->
+              <div class="contact-info-row">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <div class="contact-info-content">
+                  <h4>Phone / WhatsApp</h4>
+
+                  <a id="company-phone" href="tel:+919187928944">
+                    +91 91879 28944
+                  </a>
+                </div>
+              </div>
+
+              <!-- Address -->
+              <div class="contact-info-row">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div class="contact-info-content">
+                  <h4>Headquarters</h4>
+
+                  <p id="company-address">
+                    NO 246/3, Balaji Service Station, 9th main road, Banasawadi,
+                    Bengaluru district, Bengaluru Urban, Karnataka, 560043
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Office Location Card -->
+            <section class="contact-location-card">
+              <div class="location-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+
+              <h3>Find Our Office</h3>
+
+              <p>
+                Visit Arvin Software LLP at our office in Banasawadi, Bengaluru.
+              </p>
+
+              <a
+                id="company-map-link"
+                href="https://www.google.com/maps/search/?api=1&query=NO%20246%2F3%2C%20Balaji%20Service%20Station%2C%209th%20Main%20Road%2C%20Banasawadi%2C%20Bengaluru%2C%20Karnataka%20560043"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on Google Maps
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Shared Footer: Do not modify -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Shared JavaScript -->
+    <script src="js/common.js"></script>
+
+    <!-- Contact Page JavaScript -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        /* =================================
+         COMPANY CONTACT INFORMATION
+      ================================= */
+
+        if (typeof COMPANY !== "undefined") {
+          const email = document.getElementById("company-email");
+          const phone = document.getElementById("company-phone");
+          const address = document.getElementById("company-address");
+          const mapLink = document.getElementById("company-map-link");
+
+          if (email) {
+            email.textContent = COMPANY.email;
+            email.href = COMPANY.emailLink;
+          }
+
+          if (phone) {
+            phone.textContent = COMPANY.phone;
+            phone.href = COMPANY.phoneLink;
+          }
+
+          if (address) {
+            address.textContent = COMPANY.address;
+          }
+
+          if (mapLink) {
+            mapLink.href =
+              "https://www.google.com/maps/search/?api=1&query=" +
+              encodeURIComponent(COMPANY.address);
+          }
+        }
+
+        /* =================================
+         CONTACT FORM
+      ================================= */
+
+        const form = document.getElementById("contact-form");
+        const feedback = document.getElementById("contact-feedback");
+
+        if (!form || !feedback) return;
+
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+
+          if (!form.reportValidity()) return;
+
+          const name = document.getElementById("contact-name").value.trim();
+
+          const email = document.getElementById("contact-email").value.trim();
+
+          const subject = document
+            .getElementById("contact-subject")
+            .value.trim();
+
+          const message = document
+            .getElementById("contact-message")
+            .value.trim();
+
+          const companyEmail =
+            typeof COMPANY !== "undefined"
+              ? COMPANY.email
+              : "Arvinsoftwarellp@gmail.com";
+
+          const mailSubject = encodeURIComponent(subject);
+
+          const mailBody = encodeURIComponent(
+            "Name: " + name + "\nEmail: " + email + "\n\nMessage:\n" + message,
+          );
+
+          const mailtoLink =
+            "mailto:" +
+            companyEmail +
+            "?subject=" +
+            mailSubject +
+            "&body=" +
+            mailBody;
+
+          feedback.style.display = "block";
+
+          feedback.textContent =
+            "Your email application will open with your enquiry. Please review and send the email to complete your message.";
+
+          window.location.href = mailtoLink;
+        });
+      });
+    </script>
+  </body>
+</html>
