@@ -1,0 +1,1645 @@
+/* ==========================================
+   ARVIN SOFTWARE LLP - ABOUT US PAGE
+   Page-specific stylesheet
+   ========================================== */
+
+.about-page {
+    background: #FFFFFF;
+    color: #161A31;
+    font-family: var(--font-body);
+}
+
+.about-page *,
+.about-page *::before,
+.about-page *::after {
+    box-sizing: border-box;
+}
+
+.about-container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.about-page h1,
+.about-page h2 {
+    font-family: var(--font-headline);
+    font-weight: 700;
+}
+
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+
+.about-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 64px 0 72px;
+    background: linear-gradient(
+        115deg,
+        #0F132A 0%,
+        #24165C 55%,
+        #3E0EC9 100%
+    );
+    color: #FFFFFF;
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    right: -120px;
+    top: -200px;
+    border-radius: 50%;
+    background: rgba(149, 125, 255, 0.12);
+    pointer-events: none;
+}
+
+.about-hero .about-container {
+    position: relative;
+    z-index: 1;
+}
+
+.about-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+    font-size: 14px;
+    color: #DADCEF;
+}
+
+.about-breadcrumb a {
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: color 200ms ease;
+}
+
+.about-breadcrumb a:hover {
+    color: #CABEFF;
+}
+
+.about-breadcrumb [aria-current="page"] {
+    color: #CABEFF;
+}
+
+.about-hero h1 {
+    font-size: clamp(36px, 5vw, 48px);
+    line-height: 1.15;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+}
+
+.about-hero p {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #E6DEFF;
+    max-width: 650px;
+}
+
+/* ==========================================
+   OUR STORY SECTION
+   ========================================== */
+
+.about-story {
+    padding: 80px 0 64px;
+}
+
+.about-story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+}
+
+.about-eyebrow {
+    display: block;
+    color: #5B1EF6;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    margin-bottom: 14px;
+}
+
+.about-story-content h2 {
+    font-size: clamp(28px, 3vw, 36px);
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+    margin-bottom: 24px;
+}
+
+.about-story-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #595D78;
+    margin-bottom: 18px;
+}
+
+.about-primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 13px 24px;
+    margin-top: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.about-primary-button .material-symbols-outlined {
+    font-size: 18px;
+}
+
+/* ==========================================
+   ABSTRACT BRAND ARTWORK
+   ========================================== */
+
+.about-artwork {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    isolation: isolate;
+}
+
+.about-art-card {
+    position: absolute;
+    width: 68%;
+    height: 230px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.about-art-engineering {
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.about-art-innovation {
+    bottom: 0;
+    right: 0;
+    z-index: 2;
+}
+
+.about-art-circle {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    top: -40px;
+    right: -30px;
+    border-radius: 50%;
+    background: rgba(149, 125, 255, 0.35);
+}
+
+.about-art-square {
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    left: 30px;
+    top: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.10);
+    transform: rotate(-12deg);
+    backdrop-filter: blur(12px);
+}
+
+.about-art-sphere {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    top: 25px;
+    right: 30px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.about-art-label {
+    position: absolute;
+    bottom: 20px;
+    left: 24px;
+    color: #FFFFFF;
+    font-family: var(--font-headline);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-art-label::after {
+    content: "";
+    display: block;
+    width: 28px;
+    height: 2px;
+    margin-top: 8px;
+    background: #957DFF;
+}
+
+/* ==========================================
+   MISSION AND VISION
+   ========================================== */
+
+.about-purpose {
+    padding: 0 0 80px;
+}
+
+.about-purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.about-purpose-card {
+    position: relative;
+    overflow: hidden;
+    padding: 36px;
+    border-radius: 20px;
+    transition: transform 250ms ease,
+                box-shadow 250ms ease;
+}
+
+.about-purpose-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 35px rgba(15, 19, 42, 0.12);
+}
+
+.about-mission {
+    background: #F4EEFF;
+    border: 1px solid #E6DEFF;
+}
+
+.about-vision {
+    background: #0F132A;
+    color: #FFFFFF;
+    border: 1px solid #161A31;
+}
+
+.about-purpose-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    background: #E6DEFF;
+    color: #5B1EF6;
+}
+
+.about-purpose-icon .material-symbols-outlined {
+    font-size: 27px;
+}
+
+.about-vision .about-purpose-icon {
+    background: rgba(149, 125, 255, 0.15);
+    color: #CABEFF;
+}
+
+.about-vision .about-eyebrow {
+    color: #CABEFF;
+}
+
+.about-purpose-card h2 {
+    font-size: 26px;
+    line-height: 1.35;
+    letter-spacing: -0.4px;
+    margin-bottom: 18px;
+}
+
+.about-purpose-card p {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #595D78;
+}
+
+.about-vision p {
+    color: #DADCEF;
+}
+
+/* ==========================================
+   CALL TO ACTION
+   ========================================== */
+
+.about-cta {
+    padding: 42px 0;
+    color: #FFFFFF;
+}
+
+.about-cta-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.about-cta h2 {
+    font-size: clamp(24px, 3vw, 30px);
+    line-height: 1.35;
+}
+
+.about-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-shrink: 0;
+    padding: 14px 26px;
+    background: #FFFFFF;
+    color: #3E0EC9;
+    border-radius: 9999px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 200ms ease,
+                transform 200ms ease;
+}
+
+.about-cta-button:hover {
+    background: #F4EEFF;
+    transform: translateY(-2px);
+}
+
+.about-cta-button .material-symbols-outlined {
+    font-size: 18px;
+}
+
+.about-page a:focus-visible {
+    outline: 3px solid #957DFF;
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+   ========================================== */
+
+@media (max-width: 1023px) {
+
+    .about-story-grid {
+        gap: 32px;
+    }
+
+    .about-artwork {
+        height: 320px;
+    }
+
+    .about-art-card {
+        width: 75%;
+        height: 210px;
+    }
+
+    .about-purpose-card {
+        padding: 28px;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+   ========================================== */
+
+@media (max-width: 767px) {
+
+    .about-container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .about-hero {
+        padding: 48px 0 56px;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+
+    .about-story {
+        padding: 48px 0;
+    }
+
+    .about-story-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .about-story-content h2 {
+        font-size: 28px;
+    }
+
+    .about-story-content p {
+        font-size: 15px;
+    }
+
+    .about-artwork {
+        max-width: 460px;
+        height: 310px;
+        margin: 0 auto;
+    }
+
+    .about-art-card {
+        height: 200px;
+    }
+
+    .about-purpose {
+        padding-bottom: 48px;
+    }
+
+    .about-purpose-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-purpose-card {
+        padding: 28px;
+    }
+
+    .about-purpose-card h2 {
+        font-size: 23px;
+    }
+
+    .about-cta-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+    }
+
+    .about-cta {
+        padding: 36px 0;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .about-container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .about-artwork {
+        height: 280px;
+    }
+
+    .about-art-card {
+        height: 180px;
+    }
+
+    .about-art-sphere {
+        width: 120px;
+        height: 120px;
+    }
+
+    .about-purpose-card {
+        padding: 24px;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-purpose-card:hover,
+    .about-cta-button:hover {
+        transform: none;
+    }
+}
+
+
+/* Refined About Us Layout */
+
+.about-container {
+    max-width: 1200px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.about-hero {
+    padding: 60px 0 64px;
+}
+
+.about-hero h1 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 14px;
+}
+
+.about-breadcrumb {
+    margin-bottom: 18px;
+}
+
+.about-hero p {
+    font-size: 16px;
+}
+
+.about-story {
+    padding: 72px 0;
+}
+
+.about-story-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.about-story-content h2 {
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.about-story-content p {
+    line-height: 1.75;
+    margin-bottom: 16px;
+}
+
+.about-artwork {
+    height: 380px;
+}
+
+.about-art-card {
+    width: 60%;
+    height: 220px;
+    border-radius: 18px;
+}
+
+.about-art-engineering {
+    top: 0;
+    left: 0;
+}
+
+.about-art-innovation {
+    bottom: 0;
+    right: 0;
+}
+
+.about-purpose-grid {
+    gap: 36px;
+    align-items: stretch;
+}
+
+.about-purpose-card {
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+}
+
+.about-purpose-card:hover {
+    transform: none;
+}
+
+.about-purpose-card h2 {
+    font-size: 25px;
+    line-height: 1.4;
+}
+
+.about-purpose-card p {
+    line-height: 1.75;
+}
+
+@media (max-width: 1023px) {
+    .about-container {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
+    .about-story-grid {
+        gap: 40px;
+    }
+
+    .about-purpose-grid {
+        gap: 24px;
+    }
+
+    .about-artwork {
+        height: 340px;
+    }
+
+    .about-art-card {
+        width: 68%;
+        height: 200px;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .about-story {
+        padding: 48px 0;
+    }
+
+    .about-story-grid,
+    .about-purpose-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .about-story-content h2 {
+        font-size: 28px;
+    }
+
+    .about-artwork {
+        height: 320px;
+    }
+
+    .about-art-card {
+        width: 70%;
+        height: 190px;
+    }
+
+    .about-purpose-card {
+        padding: 28px;
+    }
+}
+
+
+/* Reference layout refinement */
+
+.about-container {
+    max-width: 1320px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+/* Our Story */
+
+.about-story {
+    padding: 72px 0 64px;
+}
+
+.about-story-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+}
+
+.about-story-content h2 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.about-story-content p {
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 16px;
+}
+
+.about-primary-button {
+    border-radius: 9999px;
+    padding: 12px 24px;
+    margin-top: 4px;
+}
+
+/* Unequal artwork proportions */
+
+.about-artwork {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1.65;
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+.about-art-card {
+    border-radius: 16px;
+    box-shadow: 0 12px 28px rgba(15, 19, 42, 0.10);
+}
+
+.about-art-engineering {
+    width: 56%;
+    height: auto;
+    aspect-ratio: 1.33;
+    top: 0;
+    left: 0;
+}
+
+.about-art-innovation {
+    width: 42%;
+    height: auto;
+    aspect-ratio: 1.1;
+    top: 25%;
+    bottom: auto;
+    right: 0;
+}
+
+.about-art-circle {
+    width: 58%;
+    height: auto;
+    aspect-ratio: 1;
+    top: 4%;
+    right: 4%;
+}
+
+.about-art-square {
+    width: 52%;
+    height: 46%;
+    left: 16%;
+    top: 40%;
+    border-radius: 0;
+    transform: none;
+    border: none;
+    backdrop-filter: none;
+}
+
+.about-art-sphere {
+    width: 56%;
+    height: auto;
+    aspect-ratio: 1;
+    top: 30%;
+    left: 8%;
+    right: auto;
+}
+
+.about-art-label {
+    left: 16px;
+    bottom: 16px;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.about-art-label::after {
+    display: none;
+}
+
+/* Compact rectangular Mission and Vision cards */
+
+.about-purpose {
+    padding: 0 0 72px;
+}
+
+.about-purpose-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.about-purpose-card {
+    padding: 30px 32px;
+    border-radius: 18px;
+    min-height: 210px;
+    box-shadow: none;
+    transform: none;
+}
+
+.about-purpose-card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.about-purpose-icon {
+    display: none;
+}
+
+.about-purpose-card .about-eyebrow {
+    font-size: 11px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.about-purpose-card h2 {
+    font-size: 23px;
+    line-height: 1.35;
+    margin-bottom: 10px;
+}
+
+.about-purpose-card p {
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+    .about-container {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+
+    .about-story-grid {
+        gap: 32px;
+    }
+
+    .about-purpose-card {
+        padding: 24px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+    .about-container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .about-story {
+        padding: 44px 0;
+    }
+
+    .about-story-grid,
+    .about-purpose-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .about-story-content h2 {
+        font-size: 27px;
+    }
+
+    .about-artwork {
+        max-width: 460px;
+        height: auto;
+    }
+
+    .about-purpose-card {
+        min-height: auto;
+        padding: 24px;
+    }
+
+    .about-purpose-card h2 {
+        font-size: 22px;
+    }
+
+    .about-purpose {
+        padding-bottom: 44px;
+    }
+}
+
+
+/* Final reference proportions */
+
+.about-container {
+    width: 88%;
+    max-width: 1440px;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.about-story {
+    padding: 72px 0 80px;
+}
+
+.about-story-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+    align-items: center;
+}
+
+.about-story-content h2 {
+    font-size: 34px;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+    margin-bottom: 16px;
+}
+
+.about-story-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.about-eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.about-primary-button {
+    background: #5B1EF6;
+    border-radius: 9999px;
+    padding: 14px 26px;
+    box-shadow: none;
+    border: none;
+}
+
+.about-primary-button .material-symbols-outlined {
+    display: none;
+}
+
+/* Artwork: unequal sizes, no overlap */
+
+.about-artwork {
+    display: grid;
+    grid-template-columns: 4fr 3fr;
+    align-items: start;
+    gap: 4px;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: auto;
+    padding-right: 24px;
+}
+
+.about-art-card {
+    position: relative;
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    box-shadow: 0 14px 30px rgba(15, 19, 42, 0.07);
+}
+
+.about-art-engineering {
+    aspect-ratio: 1.33;
+    top: auto;
+    left: auto;
+    background: linear-gradient(
+        125deg,
+        #0F132A,
+        #25156D,
+        #5B1EF6
+    );
+}
+
+.about-art-innovation {
+    aspect-ratio: 1.1;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    margin-top: 76px;
+    background: repeating-linear-gradient(
+        135deg,
+        #0F132A 0px,
+        #0F132A 12px,
+        #192345 12px,
+        #192345 24px
+    );
+}
+
+.about-art-circle {
+    width: 58%;
+    height: auto;
+    aspect-ratio: 1;
+    top: 4%;
+    right: 4%;
+    background: rgba(149, 125, 255, 0.28);
+}
+
+.about-art-square {
+    width: 52%;
+    height: 44%;
+    left: 16%;
+    top: 40%;
+    background: rgba(149, 125, 255, 0.22);
+    border-radius: 0;
+    transform: none;
+    border: none;
+}
+
+.about-art-sphere {
+    width: 56%;
+    height: auto;
+    aspect-ratio: 1;
+    top: 30%;
+    left: 8%;
+    right: auto;
+    background: linear-gradient(
+        180deg,
+        #B49AFF,
+        #45466F
+    );
+    box-shadow: none;
+}
+
+.about-art-label {
+    left: 16px;
+    bottom: 18px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.about-art-label::after {
+    display: none;
+}
+
+/* Mission and Vision */
+
+.about-purpose {
+    padding: 0 0 72px;
+}
+
+.about-purpose-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.about-purpose-card {
+    padding: 32px;
+    border-radius: 20px;
+    min-height: 220px;
+    border: none;
+    box-shadow: none;
+    transform: none;
+}
+
+.about-mission {
+    background: #F2EFFB;
+}
+
+.about-vision {
+    background: #0B193B;
+}
+
+.about-purpose-card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.about-purpose-icon {
+    display: none;
+}
+
+.about-purpose-card .about-eyebrow {
+    font-size: 12px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.about-purpose-card h2 {
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -0.4px;
+    margin-bottom: 10px;
+}
+
+.about-purpose-card p {
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1023px) {
+    .about-container {
+        width: 90%;
+    }
+
+    .about-story-grid {
+        gap: 28px;
+    }
+
+    .about-artwork {
+        padding-right: 0;
+    }
+
+    .about-art-innovation {
+        margin-top: 48px;
+    }
+
+    .about-purpose-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-container {
+        width: 90%;
+    }
+
+    .about-story {
+        padding: 40px 0 48px;
+    }
+
+    .about-story-grid,
+    .about-purpose-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .about-story-content h2 {
+        font-size: 28px;
+    }
+
+    .about-artwork {
+        max-width: 480px;
+        margin: 12px auto 0;
+    }
+
+    .about-art-innovation {
+        margin-top: 40px;
+    }
+
+    .about-purpose-card {
+        min-height: auto;
+        padding: 24px;
+    }
+
+    .about-purpose-card h2 {
+        font-size: 22px;
+    }
+
+    .about-purpose {
+        padding-bottom: 48px;
+    }
+}
+
+
+/* Compact About Us Hero */
+
+.about-hero {
+    padding: 28px 0 32px;
+}
+
+.about-breadcrumb {
+    font-size: 12px;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.about-hero h1 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+}
+
+.about-hero p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.about-hero::before {
+    width: 280px;
+    height: 280px;
+    top: -140px;
+    right: -80px;
+}
+
+@media (max-width: 767px) {
+    .about-hero {
+        padding: 24px 0 28px;
+    }
+
+    .about-hero h1 {
+        font-size: 28px;
+    }
+
+    .about-hero p {
+        font-size: 13px;
+    }
+}
+
+
+/* Space between navbar and About Us banner */
+
+.about-page {
+    margin-top: 24px;
+}
+
+@media (max-width: 767px) {
+    .about-page {
+        margin-top: 20px;
+    }
+}
+
+
+/* Balanced About Us Hero */
+
+.about-hero {
+    padding: 36px 0 40px;
+}
+
+.about-hero h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.about-hero p {
+    font-size: 15px;
+}
+
+.about-breadcrumb {
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+@media (max-width: 767px) {
+    .about-hero {
+        padding: 28px 0 32px;
+    }
+
+    .about-hero h1 {
+        font-size: 30px;
+    }
+
+    .about-hero p {
+        font-size: 14px;
+    }
+}
+
+
+/* Restore Original About Us Hero */
+
+.about-hero {
+    padding: 64px 0 72px;
+}
+
+.about-hero h1 {
+    font-size: clamp(36px, 5vw, 48px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+}
+
+.about-hero p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.about-breadcrumb {
+    font-size: 14px;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.about-hero::before {
+    width: 420px;
+    height: 420px;
+    right: -120px;
+    top: -200px;
+}
+
+@media (max-width: 767px) {
+    .about-hero {
+        padding: 48px 0 56px;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+}
+
+
+.about-hero {
+    padding: 36px 0 40px;
+}
+
+.about-hero h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+}
+
+.about-hero p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.about-breadcrumb {
+    font-size: 13px;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.about-hero::before {
+    width: 280px;
+    height: 280px;
+    top: -140px;
+    right: -80px;
+}
+
+@media (max-width: 767px) {
+    .about-hero {
+        padding: 28px 0 32px;
+    }
+
+    .about-hero h1 {
+        font-size: 30px;
+    }
+
+    .about-hero p {
+        font-size: 14px;
+    }
+}
+
+
+/* Restore About Us banner before size reduction */
+
+.about-hero {
+    padding: 60px 0 64px;
+}
+
+.about-hero h1 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
+    margin-bottom: 14px;
+}
+
+.about-hero p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.about-breadcrumb {
+    font-size: 14px;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.about-hero::before {
+    width: 420px;
+    height: 420px;
+    top: -200px;
+    right: -120px;
+}
+
+@media (max-width: 767px) {
+    .about-hero {
+        padding: 48px 0 56px;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+}
+
+
+/* Restore original About Us banner */
+
+.about-hero {
+    padding: 64px 0 72px;
+    background: linear-gradient(
+        115deg,
+        #0F132A 0%,
+        #24165C 55%,
+        #3E0EC9 100%
+    );
+}
+
+.about-hero h1 {
+    font-size: clamp(36px, 5vw, 48px);
+    line-height: 1.15;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+}
+
+.about-hero h1::after {
+    display: none;
+}
+
+.about-breadcrumb {
+    display: flex;
+    width: auto;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    font-size: 14px;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.about-hero p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.about-hero::before {
+    width: 420px;
+    height: 420px;
+    right: -120px;
+    top: -200px;
+    transform: none;
+    opacity: 1;
+    background: rgba(149, 125, 255, 0.12);
+}
+
+@media (max-width: 767px) {
+    .about-hero {
+        padding: 48px 0 56px;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .about-hero p {
+        font-size: 15px;
+    }
+}
+
+
+/* About Us image placeholders */
+
+.about-art-engineering {
+    background: url("../assets/images/about-placeholder-1.svg")
+                center / cover no-repeat;
+    border: none;
+}
+
+.about-art-innovation {
+    background: url("../assets/images/about-placeholder-2.svg")
+                center / cover no-repeat;
+    border: none;
+}
+
+.about-art-circle,
+.about-art-square,
+.about-art-sphere,
+.about-art-label {
+    display: none;
+}
+
+.about-art-card::before,
+.about-art-card::after {
+    display: none;
+}
+
+.about-art-card {
+    box-shadow: none;
+}
+
+
+/* Final spacing and alignment */
+
+.about-page {
+    margin-top: 24px;
+}
+
+.about-container {
+    width: 88%;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* Our Story spacing */
+
+.about-story {
+    padding: 64px 0 72px;
+}
+
+.about-story-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 56px;
+    align-items: center;
+}
+
+.about-story-content .about-eyebrow {
+    margin-bottom: 12px;
+}
+
+.about-story-content h2 {
+    margin-bottom: 20px;
+}
+
+.about-story-content p {
+    margin-bottom: 18px;
+}
+
+.about-primary-button {
+    margin-top: 6px;
+}
+
+/* Placeholder image spacing */
+
+.about-artwork {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 3fr);
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+    align-items: start;
+}
+
+.about-art-engineering {
+    margin: 0;
+    aspect-ratio: 4 / 3;
+}
+
+.about-art-innovation {
+    margin-top: 72px;
+    aspect-ratio: 11 / 10;
+}
+
+.about-art-card {
+    border-radius: 18px;
+}
+
+/* Mission and Vision spacing */
+
+.about-purpose {
+    padding: 0 0 72px;
+}
+
+.about-purpose-grid {
+    gap: 24px;
+    align-items: stretch;
+}
+
+.about-purpose-card {
+    padding: 32px;
+    margin: 0;
+}
+
+.about-purpose-card .about-eyebrow {
+    margin-bottom: 12px;
+}
+
+.about-purpose-card h2 {
+    margin-bottom: 12px;
+}
+
+/* Tablet */
+
+@media (max-width: 1023px) {
+    .about-container {
+        width: 90%;
+    }
+
+    .about-story-grid {
+        gap: 32px;
+    }
+
+    .about-artwork {
+        gap: 12px;
+    }
+
+    .about-art-innovation {
+        margin-top: 48px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+    .about-page {
+        margin-top: 20px;
+    }
+
+    .about-story {
+        padding: 40px 0 48px;
+    }
+
+    .about-story-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .about-artwork {
+        width: 100%;
+        max-width: 480px;
+        margin: 0 auto;
+        gap: 12px;
+    }
+
+    .about-art-innovation {
+        margin-top: 32px;
+    }
+
+    .about-purpose-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-purpose-card {
+        padding: 24px;
+    }
+
+    .about-purpose {
+        padding-bottom: 48px;
+    }
+}
+
+
+.about-hero {
+    padding: 45px 0 53px;
+}
+
+@media (max-width: 767px) {
+    .about-hero {
+        padding: 38px 0 46px;
+    }
+}
