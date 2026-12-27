@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Services - Arvin Software LLP</title>
   <link rel="shortcut icon" type="image/png" href="assets/logos/favicon.png">
   <link rel="stylesheet"
@@ -98,20 +98,253 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <link rel="stylesheet" href="css/global.css">
+  <style>
+    html, body {
+      -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
+      padding-top: 0 !important;
+      margin-top: 0 !important;
+    }
+
+    .service-hero-banner {
+      background: linear-gradient(135deg, #0B0E23 0%, #161A31 48%, #3E0EC9 100%);
+      padding-top: 140px;
+      padding-bottom: 64px;
+    }
+
+    .service-card {
+      background: #FFFFFF;
+      border: 1px solid #E6E0F0;
+      box-shadow: 0 4px 20px rgba(15, 19, 42, 0.04);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(15, 19, 42, 0.08), 0 8px 24px rgba(91, 30, 246, 0.12);
+    }
+
+    .process-card {
+      position: relative;
+      overflow: hidden;
+      background: #FFFFFF;
+      border: 1px solid #E6E0F0;
+      box-shadow: 0 4px 20px rgba(15, 19, 42, 0.04);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .process-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(91, 30, 246, 0.1);
+    }
+
+    .cta-gradient-banner {
+      background: linear-gradient(90deg, #5B1EF6 0%, #4A14D4 55%, #3E0EC9 100%);
+    }
+  </style>
 </head>
 <body class="min-h-screen bg-transparent text-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
   <!-- Navbar Placeholder -->
-  <div id="navbar-placeholder"></div>
+  <div id="navbar-placeholder" class="absolute top-0 left-0 right-0 z-50"></div>
 
   <!-- Page Content -->
-  <main>
-    <section class="max-w-[1140px] mx-auto px-gutter-xl py-section-lg">
-      <span class="font-label text-label-sm uppercase text-primary mb-gutter-sm block">OUR SERVICES</span>
-      <h1 class="font-headline text-headline-lg text-on-surface text-balance mb-gutter-md">Our Services</h1>
-      <p class="font-body text-body-md text-on-surface-variant text-pretty mb-gutter-lg">
-        This page is under development. Please check back soon for detailed information about our services.
-      </p>
+  <main class="overflow-x-hidden">
+    <!-- Full-bleed Hero Banner -->
+    <section class="service-hero-banner text-on-navy-dark">
+      <div class="max-w-[1140px] mx-auto px-gutter-xl">
+        <div class="flex items-center gap-2 text-body-sm text-navy-muted mb-gutter-md">
+          <a href="index.html" class="hover:text-white transition-colors">Home</a>
+          <span>/</span>
+          <span class="text-white">Services</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-white mb-gutter-sm">
+          Services
+        </h1>
+        <p class="font-body text-body-lg text-navy-muted max-w-[620px]">
+          Software solutions engineered for what's next.
+        </p>
+      </div>
+    </section>
+
+    <!-- What We Do / Our Services Grid -->
+    <section id="services-grid" class="max-w-[1140px] mx-auto px-gutter-xl py-section-lg">
+      <div class="mb-gutter-xl">
+        <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs block">WHAT WE DO</span>
+        <h2 class="font-headline text-headline-lg text-on-surface">Our services</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+        <!-- 1. Custom Software Development -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/01-custom-software.png" alt="Custom Software Development" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-1">Custom Software Development</h3>
+              <p class="font-label text-label-md text-primary mb-gutter-xs">Software that fits the way you work.</p>
+              <p class="font-body text-body-md text-on-surface-variant">
+                We develop tailored software solutions around your business logic, processes, and goals. No unnecessary complexity, just technology built to solve the right problems.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Web Application Development -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/02-web-app.png" alt="Web Application Development" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-1">Web Application Development</h3>
+              <p class="font-label text-label-md text-primary mb-gutter-xs">The right experience makes all the difference.</p>
+              <p class="font-body text-body-md text-on-surface-variant">
+                We create intuitive, responsive web applications that bring functionality and usability together, giving your users a better way to interact with your business.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Business Management Systems -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/03-business-management.png" alt="Business Management Systems" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-1">Business Management Systems</h3>
+              <p class="font-label text-label-md text-primary mb-gutter-xs">Bring order to the way business gets done.</p>
+              <p class="font-body text-body-md text-on-surface-variant">
+                We develop structured digital systems that help businesses organize information, standardize processes, and manage operations with greater clarity.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Digital Product Development -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/04-digital-product.png" alt="Digital Product Development" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-1">Digital Product Development</h3>
+              <p class="font-label text-label-md text-primary mb-gutter-xs">Have an idea? Let's give it a working form.</p>
+              <p class="font-body text-body-md text-on-surface-variant">
+                We transform concepts into functional digital products through thoughtful planning, design, and engineering.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Mobile Applications -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/05-mobile-apps.png" alt="Mobile Applications" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-1">Mobile Applications</h3>
+              <p class="font-label text-label-md text-primary mb-gutter-xs">Built for both Android and iOS.</p>
+              <p class="font-body text-body-md text-on-surface-variant">
+                We build fast, reliable mobile applications for Android and iOS with clean UI, smooth performance, and seamless backend integration.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. 24/7 Maintenance & Support -->
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/06-support.png" alt="24/7 Maintenance & Support" class="w-full h-full object-cover">
+          </div>
+          <div class="p-gutter-lg flex-1 flex flex-col justify-between">
+            <div>
+              <h3 class="font-headline text-headline-sm text-on-surface mb-1">24/7 Maintenance &amp; Support</h3>
+              <p class="font-label text-label-md text-primary mb-gutter-xs">Reliable support long after launch.</p>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Round-the-clock monitoring, proactive updates, performance tuning, and dedicated technical support to keep your software running smoothly.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- OUR PROCESS Section -->
+    <section id="process" class="bg-surface-subtle/60 py-section-lg border-t border-outline-subtle">
+      <div class="max-w-[1140px] mx-auto px-gutter-xl">
+        <div class="max-w-[760px] mb-gutter-xl">
+          <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs block">OUR PROCESS</span>
+          <h2 class="font-headline text-headline-lg text-on-surface mb-gutter-sm">
+            From the first idea to a lasting solution.
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant">
+            Every successful product starts with understanding the problem. Our structured development approach turns your vision into reliable, scalable software through collaboration, precision and continuous improvement.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <!-- 01 -->
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">01</span>
+            <h3 class="font-headline text-title-md text-on-surface mb-1">Discover &amp; Understand</h3>
+            <p class="font-label text-label-md text-primary mb-gutter-xs">Understanding before engineering.</p>
+            <p class="font-body text-body-sm text-on-surface-variant">
+              We begin by understanding your business, goals and challenges. Through detailed discussions and requirement analysis, we define the right direction for your solution.
+            </p>
+          </div>
+
+          <!-- 02 -->
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">02</span>
+            <h3 class="font-headline text-title-md text-on-surface mb-1">Design &amp; Develop</h3>
+            <p class="font-label text-label-md text-primary mb-gutter-xs">Turning possibilities into reality.</p>
+            <p class="font-body text-body-sm text-on-surface-variant">
+              Our team transforms requirements into thoughtful designs and robust software, combining modern technologies with practical engineering to build solutions that work.
+            </p>
+          </div>
+
+          <!-- 03 -->
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">03</span>
+            <h3 class="font-headline text-title-md text-on-surface mb-1">Test &amp; Deliver</h3>
+            <p class="font-label text-label-md text-primary mb-gutter-xs">Quality at every stage.</p>
+            <p class="font-body text-body-sm text-on-surface-variant">
+              We thoroughly test, refine and validate every solution to ensure performance, usability and reliability before deployment.
+            </p>
+          </div>
+
+          <!-- 04 -->
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">04</span>
+            <h3 class="font-headline text-title-md text-on-surface mb-1">Evolve &amp; Scale</h3>
+            <p class="font-label text-label-md text-primary mb-gutter-xs">Built for today. Ready for tomorrow.</p>
+            <p class="font-body text-body-sm text-on-surface-variant">
+              Our commitment continues beyond delivery. We help maintain, optimize and evolve your software as your business grows and new opportunities emerge.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="cta-gradient-banner py-12 text-white">
+      <div class="max-w-[1140px] mx-auto px-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div>
+          <h2 class="font-headline text-headline-md text-white mb-1">
+            Ready to build your next digital solution?
+          </h2>
+          <p class="font-body text-body-md text-primary-soft">
+            Let's discuss your requirements and turn your vision into scalable software.
+          </p>
+        </div>
+        <a href="contact.html" class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-white hover:bg-surface-subtle text-primary font-label text-label-lg transition-colors shrink-0">
+          Get in touch
+        </a>
+      </div>
     </section>
   </main>
 
