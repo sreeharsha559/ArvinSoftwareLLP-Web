@@ -102,176 +102,40 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     html, body {
       -webkit-text-size-adjust: 100%;
       overflow-x: hidden;
+      padding-top: 0 !important;
+      margin-top: 0 !important;
     }
 
     .service-hero-banner {
-      position: relative;
-      overflow: hidden;
       background: linear-gradient(135deg, #0B0E23 0%, #161A31 48%, #3E0EC9 100%);
-    }
-
-    .hero-grid-pattern {
-      background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-      background-size: 40px 40px;
-      mask-image: radial-gradient(circle at 60% 40%, black 20%, transparent 75%);
-      -webkit-mask-image: radial-gradient(circle at 60% 40%, black 20%, transparent 75%);
-    }
-
-    @keyframes heroOrbFloat {
-      0%, 100% { transform: translate(0, 0) scale(1); }
-      50% { transform: translate(18px, -14px) scale(1.06); }
-    }
-
-    @keyframes floatGentle {
-      0%, 100% { transform: translateZ(32px) translateY(0px); }
-      50% { transform: translateZ(32px) translateY(-6px); }
-    }
-
-    .hero-orb {
-      animation: heroOrbFloat 9s ease-in-out infinite;
-    }
-
-    .service-card .tilt-3d-badge {
-      animation: floatGentle 5s ease-in-out infinite;
-    }
-
-    .service-card:hover .service-icon-badge {
-      transform: translateZ(36px) scale(1.08);
-      background: rgba(255, 255, 255, 0.25);
-    }
-
-    .service-icon-badge {
-      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), background 0.3s ease;
-    }
-
-    .service-card-visual {
-      background: radial-gradient(circle at 75% 30%, rgba(149, 125, 255, 0.45), transparent 55%),
-                  linear-gradient(135deg, #0F132A 0%, #3E0EC9 100%);
-    }
-
-    .perspective-stage {
-      perspective: 1200px;
+      padding-top: 140px;
+      padding-bottom: 64px;
     }
 
     .service-card {
-      position: relative;
-      transform-style: preserve-3d;
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid rgba(222, 224, 255, 0.8);
-      box-shadow: 0 8px 30px rgba(15, 19, 42, 0.05);
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
-      will-change: transform;
+      background: #FFFFFF;
+      border: 1px solid #E6E0F0;
+      box-shadow: 0 4px 20px rgba(15, 19, 42, 0.04);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
     .service-card:hover {
-      border-color: rgba(91, 30, 246, 0.35);
-      box-shadow: 0 24px 50px rgba(15, 19, 42, 0.1), 0 12px 32px rgba(91, 30, 246, 0.18);
-    }
-
-    .process-step-num {
-      background: linear-gradient(135deg, #5B1EF6 0%, #957DFF 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(15, 19, 42, 0.08), 0 8px 24px rgba(91, 30, 246, 0.12);
     }
 
     .process-card {
       position: relative;
       overflow: hidden;
-      transform-style: preserve-3d;
       background: #FFFFFF;
       border: 1px solid #E6E0F0;
       box-shadow: 0 4px 20px rgba(15, 19, 42, 0.04);
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: transform;
-    }
-
-    .process-card::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, #5B1EF6, #957DFF);
-      opacity: 0.35;
-      transition: opacity 0.3s ease;
-    }
-
-    .process-card:hover::before {
-      opacity: 1;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
     .process-card:hover {
-      box-shadow: 0 16px 36px rgba(91, 30, 246, 0.14);
-    }
-
-    .tilt-3d-inner {
-      transform: translateZ(20px);
-      transform-style: preserve-3d;
-    }
-
-    .tilt-3d-badge {
-      transform: translateZ(32px);
-    }
-
-    .tilt-glare {
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity 0.3s ease;
-      background: radial-gradient(circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(255, 255, 255, 0.35), transparent 60%);
-      z-index: 20;
-    }
-
-    .service-card:hover .tilt-glare,
-    .process-card:hover .tilt-glare {
-      opacity: 1;
-    }
-
-    .reveal-3d {
-      opacity: 0;
-      transform: translateY(24px) rotateX(6deg);
-      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .reveal-3d.is-visible {
-      opacity: 1;
-      transform: translateY(0) rotateX(0deg);
-    }
-
-    @media (max-width: 640px) {
-      .service-hero-banner {
-        padding-top: 48px;
-        padding-bottom: 48px;
-      }
-      .service-card-visual {
-        height: 150px;
-      }
-    }
-
-    @media (hover: none) and (pointer: coarse) {
-      .service-card:hover,
-      .process-card:hover {
-        transform: none;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .reveal-3d {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
-      .service-card,
-      .process-card {
-        transition: none;
-      }
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(91, 30, 246, 0.1);
     }
 
     .cta-gradient-banner {
@@ -282,16 +146,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 <body class="min-h-screen bg-transparent text-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
   <!-- Navbar Placeholder -->
-  <div id="navbar-placeholder"></div>
+  <div id="navbar-placeholder" class="absolute top-0 left-0 right-0 z-50"></div>
 
   <!-- Page Content -->
   <main class="overflow-x-hidden">
-    <!-- Hero Banner -->
-    <section class="service-hero-banner text-on-navy-dark py-section">
-      <div class="hero-grid-pattern pointer-events-none absolute inset-0"></div>
-      <div class="hero-orb pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-primary/35 blur-3xl"></div>
-      <div class="hero-orb pointer-events-none absolute -bottom-24 left-1/4 w-72 h-72 rounded-full bg-lavender-glow/25 blur-3xl" style="animation-delay: -4s;"></div>
-      <div class="relative z-10 max-w-[1140px] mx-auto px-gutter-xl">
+    <!-- Full-bleed Hero Banner -->
+    <section class="service-hero-banner text-on-navy-dark">
+      <div class="max-w-[1140px] mx-auto px-gutter-xl">
         <div class="flex items-center gap-2 text-body-sm text-navy-muted mb-gutter-md">
           <a href="index.html" class="hover:text-white transition-colors">Home</a>
           <span>/</span>
@@ -301,162 +162,93 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           Services
         </h1>
         <p class="font-body text-body-lg text-navy-muted max-w-[620px]">
-          End-to-end industrial engineering — from site assessment and installation to 24/7 remote monitoring.
+          Software solutions engineered for what's next.
         </p>
       </div>
     </section>
 
     <!-- What We Do / Our Services Grid -->
-    <section class="max-w-[1140px] mx-auto px-gutter-xl py-section-lg">
+    <section id="services-grid" class="max-w-[1140px] mx-auto px-gutter-xl py-section-lg">
       <div class="mb-gutter-xl">
         <span class="font-label text-label-sm uppercase text-primary mb-gutter-xs block">WHAT WE DO</span>
         <h2 class="font-headline text-headline-lg text-on-surface">Our services</h2>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg perspective-stage">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
         <!-- 1. Custom Software Development -->
-        <article class="service-card rounded-lg overflow-hidden flex flex-col reveal-3d" data-tilt>
-          <div class="tilt-glare"></div>
-          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
-            <div class="absolute -top-8 -right-8 w-40 h-40 rounded-full bg-lavender-glow/25 blur-sm"></div>
-            <!-- 3D Code Terminal Visual -->
-            <div class="absolute right-6 top-5 w-44 h-28 rounded-lg bg-white/10 backdrop-blur-md border border-white/20 p-3 shadow-lg tilt-3d-badge">
-              <div class="flex gap-1.5 mb-2.5">
-                <span class="w-2 h-2 rounded-full bg-rose-400/80"></span>
-                <span class="w-2 h-2 rounded-full bg-amber-300/80"></span>
-                <span class="w-2 h-2 rounded-full bg-emerald-400/80"></span>
-              </div>
-              <div class="space-y-1.5">
-                <div class="h-2 w-24 rounded bg-lavender-glow/70"></div>
-                <div class="h-2 w-32 rounded bg-white/30"></div>
-                <div class="h-2 w-20 rounded bg-white/20"></div>
-              </div>
-            </div>
-            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/25 tilt-3d-badge">
-              <span class="material-symbols-outlined text-[22px]">code</span>
-            </span>
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/01-custom-software.png" alt="Custom Software Development" class="w-full h-full object-cover">
           </div>
           <div class="p-gutter-lg flex-1 flex flex-col justify-between">
             <div>
               <h3 class="font-headline text-headline-sm text-on-surface mb-1">Custom Software Development</h3>
               <p class="font-label text-label-md text-primary mb-gutter-xs">Software that fits the way you work.</p>
-              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant">
                 We develop tailored software solutions around your business logic, processes, and goals. No unnecessary complexity, just technology built to solve the right problems.
               </p>
             </div>
-
           </div>
         </article>
 
         <!-- 2. Web Application Development -->
-        <article class="service-card rounded-lg overflow-hidden flex flex-col reveal-3d" data-tilt>
-          <div class="tilt-glare"></div>
-          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
-            <div class="absolute -top-6 -right-6 w-36 h-36 rounded-full bg-white/10"></div>
-            <!-- 3D Browser UI Visual -->
-            <div class="absolute right-6 top-5 w-44 h-28 rounded-lg bg-white/10 backdrop-blur-md border border-white/20 p-2.5 shadow-lg tilt-3d-badge">
-              <div class="h-2.5 w-full rounded bg-white/20 mb-2"></div>
-              <div class="grid grid-cols-3 gap-1.5 h-16">
-                <div class="col-span-1 rounded bg-lavender-glow/50"></div>
-                <div class="col-span-2 rounded bg-white/20"></div>
-              </div>
-            </div>
-            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/25 tilt-3d-badge">
-              <span class="material-symbols-outlined text-[22px]">web</span>
-            </span>
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/02-web-app.png" alt="Web Application Development" class="w-full h-full object-cover">
           </div>
           <div class="p-gutter-lg flex-1 flex flex-col justify-between">
             <div>
               <h3 class="font-headline text-headline-sm text-on-surface mb-1">Web Application Development</h3>
               <p class="font-label text-label-md text-primary mb-gutter-xs">The right experience makes all the difference.</p>
-              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant">
                 We create intuitive, responsive web applications that bring functionality and usability together, giving your users a better way to interact with your business.
               </p>
             </div>
-
           </div>
         </article>
 
         <!-- 3. Business Management Systems -->
-        <article class="service-card rounded-lg overflow-hidden flex flex-col reveal-3d" data-tilt>
-          <div class="tilt-glare"></div>
-          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
-            <div class="absolute -bottom-10 -right-10 w-44 h-44 rounded-full bg-lavender-glow/20"></div>
-            <!-- 3D Dashboard Metrics Visual -->
-            <div class="absolute right-6 top-5 w-44 h-28 rounded-lg bg-white/10 backdrop-blur-md border border-white/20 p-3 shadow-lg flex items-end gap-2 tilt-3d-badge">
-              <div class="w-5 h-8 rounded-t bg-white/25"></div>
-              <div class="w-5 h-14 rounded-t bg-lavender-glow/70"></div>
-              <div class="w-5 h-10 rounded-t bg-white/35"></div>
-              <div class="w-5 h-18 rounded-t bg-primary-soft/80"></div>
-              <div class="w-5 h-12 rounded-t bg-white/30"></div>
-            </div>
-            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/25 tilt-3d-badge">
-              <span class="material-symbols-outlined text-[22px]">dashboard</span>
-            </span>
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/03-business-management.png" alt="Business Management Systems" class="w-full h-full object-cover">
           </div>
           <div class="p-gutter-lg flex-1 flex flex-col justify-between">
             <div>
               <h3 class="font-headline text-headline-sm text-on-surface mb-1">Business Management Systems</h3>
               <p class="font-label text-label-md text-primary mb-gutter-xs">Bring order to the way business gets done.</p>
-              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant">
                 We develop structured digital systems that help businesses organize information, standardize processes, and manage operations with greater clarity.
               </p>
             </div>
-
           </div>
         </article>
 
         <!-- 4. Digital Product Development -->
-        <article class="service-card rounded-lg overflow-hidden flex flex-col reveal-3d" data-tilt>
-          <div class="tilt-glare"></div>
-          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
-            <div class="absolute top-4 right-10 w-28 h-28 rounded-full bg-white/10"></div>
-            <!-- 3D Layered Product Rings Visual -->
-            <div class="absolute right-10 top-6 w-28 h-28 rounded-full border-2 border-lavender-glow/50 flex items-center justify-center tilt-3d-badge">
-              <div class="w-16 h-16 rounded-full border-2 border-white/40 bg-white/10 backdrop-blur-md flex items-center justify-center">
-                <div class="w-6 h-6 rounded-full bg-lavender-glow shadow-lg shadow-lavender-glow/60"></div>
-              </div>
-            </div>
-            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/25 tilt-3d-badge">
-              <span class="material-symbols-outlined text-[22px]">lightbulb</span>
-            </span>
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/04-digital-product.png" alt="Digital Product Development" class="w-full h-full object-cover">
           </div>
           <div class="p-gutter-lg flex-1 flex flex-col justify-between">
             <div>
               <h3 class="font-headline text-headline-sm text-on-surface mb-1">Digital Product Development</h3>
               <p class="font-label text-label-md text-primary mb-gutter-xs">Have an idea? Let's give it a working form.</p>
-              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant">
                 We transform concepts into functional digital products through thoughtful planning, design, and engineering.
               </p>
             </div>
-
           </div>
         </article>
 
         <!-- 5. Mobile Applications -->
-        <article class="service-card rounded-lg overflow-hidden flex flex-col reveal-3d" data-tilt>
-          <div class="tilt-glare"></div>
-          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
-            <div class="absolute -top-6 left-10 w-32 h-32 rounded-full bg-lavender-glow/20"></div>
-            <!-- 3D Smartphone Frame Visual -->
-            <div class="absolute right-10 top-4 w-20 h-32 rounded-xl bg-white/10 backdrop-blur-md border-2 border-white/25 p-2 shadow-lg flex flex-col justify-between tilt-3d-badge">
-              <div class="w-6 h-1 rounded-full bg-white/30 mx-auto"></div>
-              <div class="space-y-1.5">
-                <div class="h-2 w-full rounded bg-lavender-glow/60"></div>
-                <div class="h-2 w-10 rounded bg-white/30"></div>
-                <div class="h-6 w-full rounded bg-white/15"></div>
-              </div>
-              <div class="w-4 h-1 rounded-full bg-white/30 mx-auto"></div>
-            </div>
-            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/25 tilt-3d-badge">
-              <span class="material-symbols-outlined text-[22px]">smartphone</span>
-            </span>
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/05-mobile-apps.png" alt="Mobile Applications" class="w-full h-full object-cover">
           </div>
           <div class="p-gutter-lg flex-1 flex flex-col justify-between">
             <div>
               <h3 class="font-headline text-headline-sm text-on-surface mb-1">Mobile Applications</h3>
               <p class="font-label text-label-md text-primary mb-gutter-xs">Built for both Android and iOS.</p>
-              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant">
                 We build fast, reliable mobile applications for Android and iOS with clean UI, smooth performance, and seamless backend integration.
               </p>
             </div>
@@ -464,32 +256,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </article>
 
         <!-- 6. 24/7 Maintenance & Support -->
-        <article class="service-card rounded-lg overflow-hidden flex flex-col reveal-3d" data-tilt>
-          <div class="tilt-glare"></div>
-          <div class="h-44 w-full service-card-visual relative overflow-hidden flex items-end p-gutter-md">
-            <div class="absolute -bottom-8 right-6 w-36 h-36 rounded-full bg-white/10"></div>
-            <!-- 3D Uptime & Support Status Visual -->
-            <div class="absolute right-6 top-6 w-40 h-24 rounded-lg bg-white/10 backdrop-blur-md border border-white/20 p-3 shadow-lg flex flex-col justify-between tilt-3d-badge">
-              <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span class="text-[11px] font-label text-white/90 tracking-wide">24/7 ACTIVE</span>
-              </div>
-              <div class="space-y-1.5">
-                <div class="h-1.5 w-full rounded bg-white/20 overflow-hidden">
-                  <div class="h-full w-11/12 rounded bg-emerald-400/80"></div>
-                </div>
-                <div class="h-1.5 w-24 rounded bg-lavender-glow/60"></div>
-              </div>
-            </div>
-            <span class="relative z-10 w-10 h-10 rounded-lg bg-white/15 backdrop-blur-md text-white flex items-center justify-center border border-white/25 tilt-3d-badge">
-              <span class="material-symbols-outlined text-[22px]">support_agent</span>
-            </span>
+        <article class="service-card rounded-lg overflow-hidden flex flex-col">
+          <div class="h-44 w-full bg-surface-subtle overflow-hidden">
+            <img src="assets/images/06-support.png" alt="24/7 Maintenance & Support" class="w-full h-full object-cover">
           </div>
           <div class="p-gutter-lg flex-1 flex flex-col justify-between">
             <div>
               <h3 class="font-headline text-headline-sm text-on-surface mb-1">24/7 Maintenance &amp; Support</h3>
               <p class="font-label text-label-md text-primary mb-gutter-xs">Reliable support long after launch.</p>
-              <p class="font-body text-body-md text-on-surface-variant mb-gutter-md">
+              <p class="font-body text-body-md text-on-surface-variant">
                 Round-the-clock monitoring, proactive updates, performance tuning, and dedicated technical support to keep your software running smoothly.
               </p>
             </div>
@@ -511,11 +286,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg perspective-stage">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
           <!-- 01 -->
-          <div class="process-card rounded-lg p-gutter-lg reveal-3d" data-tilt>
-            <div class="tilt-glare"></div>
-            <span class="font-stat text-headline-md process-step-num block mb-gutter-sm">01</span>
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">01</span>
             <h3 class="font-headline text-title-md text-on-surface mb-1">Discover &amp; Understand</h3>
             <p class="font-label text-label-md text-primary mb-gutter-xs">Understanding before engineering.</p>
             <p class="font-body text-body-sm text-on-surface-variant">
@@ -524,9 +298,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <!-- 02 -->
-          <div class="process-card rounded-lg p-gutter-lg reveal-3d" data-tilt>
-            <div class="tilt-glare"></div>
-            <span class="font-stat text-headline-md process-step-num block mb-gutter-sm">02</span>
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">02</span>
             <h3 class="font-headline text-title-md text-on-surface mb-1">Design &amp; Develop</h3>
             <p class="font-label text-label-md text-primary mb-gutter-xs">Turning possibilities into reality.</p>
             <p class="font-body text-body-sm text-on-surface-variant">
@@ -535,9 +308,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <!-- 03 -->
-          <div class="process-card rounded-lg p-gutter-lg reveal-3d" data-tilt>
-            <div class="tilt-glare"></div>
-            <span class="font-stat text-headline-md process-step-num block mb-gutter-sm">03</span>
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">03</span>
             <h3 class="font-headline text-title-md text-on-surface mb-1">Test &amp; Deliver</h3>
             <p class="font-label text-label-md text-primary mb-gutter-xs">Quality at every stage.</p>
             <p class="font-body text-body-sm text-on-surface-variant">
@@ -546,9 +318,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
 
           <!-- 04 -->
-          <div class="process-card rounded-lg p-gutter-lg reveal-3d" data-tilt>
-            <div class="tilt-glare"></div>
-            <span class="font-stat text-headline-md process-step-num block mb-gutter-sm">04</span>
+          <div class="process-card rounded-lg p-gutter-lg">
+            <span class="font-stat text-headline-md text-primary block mb-gutter-sm">04</span>
             <h3 class="font-headline text-title-md text-on-surface mb-1">Evolve &amp; Scale</h3>
             <p class="font-label text-label-md text-primary mb-gutter-xs">Built for today. Ready for tomorrow.</p>
             <p class="font-body text-body-sm text-on-surface-variant">
@@ -581,49 +352,5 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <div id="footer-placeholder"></div>
 
   <script src="js/common.js"></script>
-  <script>
-    (function () {
-      var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (!prefersReducedMotion) {
-        document.querySelectorAll('[data-tilt]').forEach(function (card) {
-          card.addEventListener('mousemove', function (e) {
-            var rect = card.getBoundingClientRect();
-            var x = e.clientX - rect.left;
-            var y = e.clientY - rect.top;
-            var centerX = rect.width / 2;
-            var centerY = rect.height / 2;
-            var rotateX = ((y - centerY) / centerY) * -6;
-            var rotateY = ((x - centerX) / centerX) * 6;
-
-            card.style.transform = 'rotateX(' + rotateX + 'deg) rotateY(' + rotateY + 'deg) translateY(-4px)';
-            card.style.setProperty('--glare-x', ((x / rect.width) * 100) + '%');
-            card.style.setProperty('--glare-y', ((y / rect.height) * 100) + '%');
-          });
-
-          card.addEventListener('mouseleave', function () {
-            card.style.transform = 'rotateX(0deg) rotateY(0deg) translateY(0px)';
-          });
-        });
-      }
-
-      var revealEls = document.querySelectorAll('.reveal-3d');
-      revealEls.forEach(function (el, idx) {
-        el.style.transitionDelay = ((idx % 3) * 80) + 'ms';
-      });
-      if ('IntersectionObserver' in window) {
-        var observer = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              observer.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12 });
-        revealEls.forEach(function (el) { observer.observe(el); });
-      } else {
-        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
-      }
-    })();
-  </script>
 
 </body></html>
