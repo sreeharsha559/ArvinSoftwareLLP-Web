@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<base href="/">
+<title>Careers admin | ARVIN SOFTWARE LLP</title>
+<link rel="icon" href="assets/logos/favicon.png">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/careers.css">
+<script defer src="js/common.js"></script>
+<script defer src="js/admin.js"></script></head>
+<body class="admin">
+<a class="skip" href="/admin/#main">Skip to content</a>
+<div id="navbar-placeholder"></div>
+<main class="wrap" id="main">
+<section id="login-panel" aria-labelledby="login-title">
+<div class="tag">ARVIN SOFTWARE LLP</div>
+<h1 id="login-title">Unlock workspace</h1>
+<p>Enter your local workspace credentials.</p>
+<form id="login" method="post" inert>
+<label>Username<input name="username" autocomplete="username" required></label>
+<label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+<p role="alert" id="login-error"></p>
+<button type="submit">Sign in</button>
+</form>
+<p class="note">This lock applies to this browser only. Use a unique password and store only public information.</p>
+<a href="careers.html">Back to careers</a>
+</section>
+<noscript>Enable JavaScript to access your workspace.</noscript>
+<template id="dashboard">
+<div class="bar intro"><div><div class="tag">Careers admin</div><h1>Position drafts</h1></div>
+<div><a class="plain" href="careers.html">View careers &nearr;</a> <button id="export" disabled>Export listings</button> <button id="logout">Sign out</button></div></div>
+<p class="note">Drafts stay in this browser. Export approved listings to openings.json for deployment. Export replaces the entire list when deployed.</p>
+<div class="workspace">
+<section><div class="bar"><h2>Drafts</h2><a href="/admin/#editor">Go to form &darr;</a></div>
+<p role="status" id="status"></p><div id="jobs"></div></section>
+<form id="editor" tabindex="-1" aria-labelledby="form-title">
+<div class="wide"><h2 id="form-title">Add position</h2>
+<p>All fields are required except the application link.</p></div>
+<label>Position title<input placeholder="e.g. Design Intern" name="title" required maxlength="150"></label>
+<label>Team<input name="team" required maxlength="150"></label>
+<label>Location<input name="location" required maxlength="150"></label>
+<label>Work arrangement<select name="mode" required><option value="">Choose arrangement</option><option>Arrangement pending</option><option>On-site</option><option>Hybrid</option><option>Remote</option></select></label>
+<label>Responsibilities<textarea name="responsibilities" required rows="4" maxlength="5000"></textarea></label>
+<label>Requirements<textarea name="requirements" required rows="4" maxlength="5000"></textarea></label>
+<label>Approved application URL (optional)<input name="url" placeholder="https://" type="url" maxlength="2048"></label>
+<div><button id="save">Add position</button> <button type="reset" class="plain">Cancel</button></div></form>
+</div></template></main>
+<footer><div class="wrap bar"><strong>ARVIN SOFTWARE LLP</strong><nav><a href="privacy-policy.html">Privacy</a><a href="terms-and-conditions.html">Terms</a></nav></div></footer>
+</body></html>

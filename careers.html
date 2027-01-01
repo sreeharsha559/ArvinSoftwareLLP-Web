@@ -1,123 +1,94 @@
-<!DOCTYPE html><html lang="en"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Careers - Arvin Software LLP</title>
-  <link rel="shortcut icon" type="image/png" href="assets/logos/favicon.png">
-  <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
-globalThis.tailwind = globalThis.tailwind || {};
-globalThis.tailwind.config = {
-  darkMode: 'class',
-  theme: {
-    extend: {
-      colors: {
-        'primary': '#5B1EF6',
-        'on-primary': '#FFFFFF',
-        'primary-deep': '#3E0EC9',
-        'on-primary-deep': '#FFFFFF',
-        'primary-soft': '#E6DEFF',
-        'on-primary-soft': '#1D0061',
-        'navy-dark': '#0F132A',
-        'on-navy-dark': '#FFFFFF',
-        'navy-mid': '#161A31',
-        'on-navy-mid': '#FFFFFF',
-        'navy-muted': '#A6A9C7',
-        'surface': '#FFFFFF',
-        'on-surface': '#161A31',
-        'surface-subtle': '#F4EEFF',
-        'on-surface-subtle': '#161A31',
-        'on-surface-variant': '#595D78',
-        'outline': '#DEE0FF',
-        'outline-subtle': '#E6E0F0',
-        'outline-dark': '#41455F',
-        'lavender-glow': '#957DFF',
-        'error': '#BA1A1A',
-        'on-error': '#FFFFFF',
-      },
-      borderRadius: {
-        'sm': '6px',
-        'DEFAULT': '8px',
-        'md': '12px',
-        'lg': '16px',
-        'xl': '20px',
-        'full': '9999px',
-      },
-      spacing: {
-        'gutter-xs': '4px',
-        'gutter-sm': '8px',
-        'gutter-md': '16px',
-        'gutter-lg': '24px',
-        'gutter-xl': '32px',
-        'section': '64px',
-        'section-lg': '80px',
-        'page-margin': '32px',
-      },
-      fontFamily: {
-        'display': ['"Lato"', 'sans-serif'],
-        'headline': ['"Lato"', 'sans-serif'],
-        'title': ['"Lato"', 'sans-serif'],
-        'body': ['"Aptos"', '"Segoe UI"', 'Arial', 'sans-serif'],
-        'label': ['"Aptos"', '"Segoe UI"', 'Arial', 'sans-serif'],
-        'stat': ['"Lato"', 'sans-serif'],
-      },
-      fontSize: {
-        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
-        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
-        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
-        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
-        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
-        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
-        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
-        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
-        'stat-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'stat-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
-      },
-      transitionDuration: {
-        'state-change': '150ms',
-        'surface-enter': '250ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'surface-enter': '0ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'ease-out',
-        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
-      },
-    },
-  },
-};
-if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
-</script>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <link rel="stylesheet" href="css/global.css">
-</head>
-<body class="min-h-screen bg-transparent text-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
-
-  <!-- Navbar Placeholder -->
-  <div id="navbar-placeholder"></div>
-
-  <!-- Page Content -->
-  <main>
-    <section class="max-w-[1140px] mx-auto px-gutter-xl py-section-lg">
-      <span class="font-label text-label-sm uppercase text-primary mb-gutter-sm block">CAREERS</span>
-      <h1 class="font-headline text-headline-lg text-on-surface text-balance mb-gutter-md">Join Our Team</h1>
-      <p class="font-body text-body-md text-on-surface-variant text-pretty mb-gutter-lg">
-        This page is under development. Please check back soon for career opportunities at Arvin Software LLP.
-      </p>
-    </section>
-  </main>
-
-  <!-- Footer Placeholder -->
-  <div id="footer-placeholder"></div>
-
-  <script src="js/common.js"></script>
-
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore careers at Arvin Software LLP. Review responsibilities, requirements and application instructions for each opening.">
+<title>Careers | ARVIN SOFTWARE LLP</title>
+<link rel="icon" href="assets/logos/favicon.png">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/careers.css">
+<script defer src="js/common.js"></script>
+<script defer src="js/careers.js"></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="navbar-placeholder"></div>
+<main id="main">
+<div class="hero"><div class="wrap split">
+<div><div class="tag">Careers at Arvin</div>
+<h1>Explore <em>careers</em></h1>
+<p>Find a position that fits your skills. Explore the work, check the requirements and apply directly from the listing.</p>
+<a class="btn" href="#openings">View openings <span aria-hidden="true">↓</span></a></div>
+<svg viewBox="0 0 520 390" aria-hidden="true">
+<defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#37245c"/></pattern></defs>
+<circle cx="357" cy="141" r="123" fill="#a995ff"/>
+<path d="M63 323V175a124 124 0 0 1 248 0v148" fill="#d0c3ff"/>
+<path d="M103 323V179a84 84 0 0 1 168 0v144" fill="#161a31"/>
+<path d="M20 354V230h133v124" fill="url(#dots)"/>
+<g stroke="#251d42" stroke-width="2" stroke-linejoin="round">
+<g transform="translate(108 325)"><path fill="#5b1ef6" d="M0 0l75 31v34L0 34Z"/><path fill="#33215f" d="M75 31l64-30v34L75 65Z"/><path fill="#fdf7ed" d="M0 0l64-30 75 31-64 30Z"/></g><g transform="translate(169 274)"><path fill="#5b1ef6" d="M0 0l75 31v34L0 34Z"/><path fill="#33215f" d="M75 31l64-30v34L75 65Z"/><path fill="#fdf7ed" d="M0 0l64-30 75 31-64 30Z"/></g><g transform="translate(230 223)"><path fill="#5b1ef6" d="M0 0l75 31v34L0 34Z"/><path fill="#33215f" d="M75 31l64-30v34L75 65Z"/><path fill="#fdf7ed" d="M0 0l64-30 75 31-64 30Z"/></g><g transform="translate(291 172)"><path fill="#5b1ef6" d="M0 0l75 31v34L0 34Z"/><path fill="#33215f" d="M75 31l64-30v34L75 65Z"/><path fill="#fdf7ed" d="M0 0l64-30 75 31-64 30Z"/></g><g transform="translate(352 121)"><path fill="#5b1ef6" d="M0 0l75 31v34L0 34Z"/><path fill="#33215f" d="M75 31l64-30v34L75 65Z"/><path fill="#fdf7ed" d="M0 0l64-30 75 31-64 30Z"/></g>
+</g><path d="M380 100V46m-24 24 24-24 24 24" fill="none" stroke="#251d42" stroke-width="7"/>
+<path fill="#fff9df" d="M189 116q0 57 48 57-48 0-48 57 0-57-48-57 48 0 48-57"/></svg>
+</div></div>
+<section class="wrap" id="openings" tabindex="-1">
+<h2>Current openings</h2>
+<form id="filters" hidden role="search" aria-label="Filter positions"><label>Keyword<input type="search" name="keyword" placeholder="Search roles or skills"></label>
+<label>Team<select name="team"></select></label>
+<label>Location<select name="location"></select></label>
+<label>Work arrangement<select name="mode"></select></label>
+<button class="plain" type="reset">Clear filters</button></form>
+<p role="status" id="status"></p><div id="jobs"></div>
+<noscript>Enable JavaScript to view openings or contact us below.</noscript></section>
+<section id="hiring" aria-labelledby="apply-title">
+  <div class="wrap">
+    <h2 id="apply-title">How to apply</h2>
+    <ol class="steps" role="list">
+      <li><span aria-hidden="true">01</span>
+        <h3>Choose a role</h3>
+        <p>Open a listing to review the responsibilities, required skills and work location.</p>
+      </li>
+      <li><span aria-hidden="true">02</span>
+        <h3>Prepare your materials</h3>
+        <p>Gather the documents requested in the listing. Highlight experience relevant to the role.</p>
+      </li>
+      <li><span aria-hidden="true">03</span>
+        <h3>Submit your application</h3>
+        <p>Select <strong>Apply</strong> in the listing and follow the instructions on the application page.</p>
+      </li>
+    </ol>
+    <aside id="contact" aria-labelledby="question">
+      <div><h2 id="question">Questions about a role?</h2>
+        <p>Include the position title in your email so we can direct your question to the right person.</p>
+      </div>
+      <a href="mailto:Arvinsoftwarellp@gmail.com?subject=Careers%20enquiry">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/>
+        </svg> Email us
+      </a>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="career-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><a href="index.html"><img src="assets/logos/Logo1.png" alt="Arvin Software LLP home" width="180"></a>
+        <p>We make technology make sense.</p>
+      </div>
+      <nav aria-label="Company"><h3>Company</h3>
+        <a href="about.html">About us</a><a href="services.html">Services</a><a href="work.html">Our work</a>
+      </nav>
+      <nav aria-label="Careers"><h3>Careers</h3>
+        <a href="#openings">Current openings</a><a href="#hiring">How to apply</a><a href="contact.html">Contact us</a>
+      </nav>
+      <address><h3>Get in touch</h3>
+        <a href="mailto:Arvinsoftwarellp@gmail.com">Arvinsoftwarellp@gmail.com</a>
+        <a href="tel:+919187928944">+91 91879 28944</a>
+        <span>Bengaluru, Karnataka, India</span>
+      </address>
+    </div>
+    <div class="bar"><span>&copy; Arvin Software LLP. All rights reserved.</span>
+      <nav aria-label="Legal"><a href="privacy-policy.html">Privacy policy</a><a href="terms-and-conditions.html">Terms and conditions</a></nav>
+    </div>
+  </div>
+</footer>
 </body></html>
