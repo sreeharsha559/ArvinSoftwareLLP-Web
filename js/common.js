@@ -69,12 +69,16 @@ var COMPANY = {
 
     /* Highlight active navigation link */
     var currentPath = window.location.pathname;
-    var currentFile = currentPath.split('/').pop() || 'index.html';
+    var currentFile = document.body.classList.contains('admin') ? 'admin' : (currentPath.split('/').pop() || 'index.html');
 
     nav.querySelectorAll('.site-nav-link').forEach(function (link) {
       var linkPath = link.getAttribute('href');
+      if (currentFile === 'admin' && linkPath === 'careers.html') {
+        link.setAttribute('aria-current', 'location');
+      }
       if (linkPath === currentFile || (currentFile === '' && linkPath === 'index.html') || (currentFile === 'index.html' && linkPath === 'index.html')) {
         link.style.color = '#5B1EF6';
+        link.setAttribute('aria-current', 'page');
       }
     });
 
@@ -90,11 +94,18 @@ var COMPANY = {
       toggle.addEventListener('click', function () {
         setMenu(!menu.classList.contains('open'));
       });
+      nav.addEventListener('focusout', function (event) {
+        if (event.relatedTarget && !nav.contains(event.relatedTarget)) setMenu(false);
+      });
+      window.matchMedia('(min-width: 900px)').addEventListener('change', function () { setMenu(false); });
       menu.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', function () { setMenu(false); });
       });
       document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') setMenu(false);
+        if (e.key === 'Escape' && menu.classList.contains('open')) {
+          setMenu(false);
+          toggle.focus();
+        }
       });
     }
   };
